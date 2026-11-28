@@ -5758,3 +5758,23 @@ us:la:census-county:22013,LA,2026-11-27T22:41:00-05:00,Bienville Parish Louisian
 us:ma:priority-roster:holbrook,MA,2026-11-27T22:41:00-05:00,Holbrook Massachusetts official election results town clerk archive | site:holbrookma.gov election results,observed_link_candidate
 us:me:municipality:great-pond,ME,2026-11-27T22:41:00-05:00,Great Pond Maine official election results town clerk archive | site:greatpondme.com election results,observed_link_candidate
 us:mi:county:kalamazoo,MI,2026-11-27T22:41:00-05:00,Kalamazoo County Michigan official election results archive dashboard | site:kalcounty.gov elections results 2026,observed_link_candidate
+us:nd:census-county:38099,ND,2026-11-28T00:24:50-05:00,Walsh County North Dakota official election results archive | site:walshcountynd.com election results,incomplete
+us:ne:census-county:31013,NE,2026-11-28T00:24:50-05:00,Box Butte County Nebraska official election results archive | site:boxbuttecounty.us election results,incomplete
+us:sc:census-county:45007,SC,2026-11-28T00:24:50-05:00,Anderson County South Carolina official election results archive | site:andersoncountysc.org election results,incomplete
+us:sd:census-county:46063,SD,2026-11-28T00:24:50-05:00,Harding County South Dakota official election results archive | site:hardingcountysd.com election results,incomplete
+us:vt:priority-roster:ira,VT,2026-11-28T00:24:50-05:00,Ira Vermont official election results town clerk archive | site:townofira.com election results,incomplete
+us:wa:census-county:53035,WA,2026-11-28T00:24:50-05:00,Kitsap County Washington official election results archive dashboard | site:kitsap.gov election results,incomplete
+us:wi:ltsb2026:bayfield-bell-05a504db0c82df68,WI,2026-11-28T00:24:50-05:00,Town of Bell Wisconsin official election results clerk archive | site:townofbell.com election results,incomplete
+us:wv:census-county:54079,WV,2026-11-28T00:24:50-05:00,Putnam County West Virginia official election results archive | site:putnamwv.org election results,incomplete
+us:wy:census-county:56007,WY,2026-11-28T00:24:50-05:00,Carbon County Wyoming official election results archive | site:carbonwy.com election results,incomplete
+us:az:census-county:04003,AZ,2026-11-28T00:24:50-05:00,Cochise County Arizona official election results archive recorder | site:cochise.az.gov election results 2026,incomplete
+us:ca:census-county:06049,CA,2026-11-28T00:24:50-05:00,Modoc County California official election results archive | site:co.modoc.ca.us election results,completed_no_new_urls
+us:co:census-county:08023,CO,2026-11-28T00:24:50-05:00,Costilla County Colorado official election results archive | site:costillacounty.colorado.gov elections results,incomplete
+us:ct:municipality:thompson,CT,2026-11-28T00:24:50-05:00,Thompson Connecticut official election results archive | site:thompsonct.org election results,observed_link_candidate
+us:fl:census-county:12015,FL,2026-11-28T00:24:50-05:00,Charlotte County Florida official election results archive | site:soecharlottecountyfl.gov election results,observed_link_candidate
+us:ga:census-county:13291,GA,2026-11-28T00:24:50-05:00,Union County Georgia official election results archive | site:unioncountyga.gov election results,observed_link_candidate
+us:ia:census-county:19077,IA,2026-11-28T00:24:50-05:00,Guthrie County Iowa official election results archive | site:guthriecounty.gov elections results,observed_link_candidate
+us:md:census-county:24015,MD,2026-11-28T00:24:50-05:00,Cecil County Maryland official election results archive | site:cecilcountymd.gov elections results,observed_link_candidate
+us:mn:census-county:27059,MN,2026-11-28T00:24:50-05:00,Isanti County Minnesota official election results archive | site:co.isanti.mn.us election results,observed_link_candidate
+us:mo:census-county:29510,MO,2026-11-28T00:24:50-05:00,St. Louis city Missouri official election results archive | site:stlouis-mo.gov government elections results archive,observed_link_candidate
+us:ms:census-county:28055,MS,2026-11-28T00:24:50-05:00,Issaquena County Mississippi official election results archive | site:issaquenacounty.com election results,observed_link_candidate
