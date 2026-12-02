@@ -5937,3 +5937,23 @@ us:la:census-county:22021,LA,2026-12-02T12:22:04-05:00,Caldwell Parish Louisiana
 us:ma:priority-roster:holyoke,MA,2026-12-02T12:22:04-05:00,Holyoke Massachusetts official election results city clerk archive,observed_link_candidate
 us:md:census-county:24023,MD,2026-12-02T12:22:04-05:00,Garrett County Maryland official election results board archive,observed_link_candidate
 us:me:municipality:guilford,ME,2026-12-02T12:22:04-05:00,Guilford Maine official election results town clerk archive,observed_link_candidate
+us:nd:census-county:38105,ND,2026-12-02T13:29:06-05:00,Williams County North Dakota official election results county auditor archive,observed_link_candidate
+us:ne:census-county:31019,NE,2026-12-02T13:29:06-05:00,Buffalo County Nebraska official election results election commission archive,observed_link_candidate
+us:sc:census-county:45013,SC,2026-12-02T13:29:06-05:00,Beaufort County South Carolina official election results board vendor,observed_link_candidate
+us:sd:census-county:46069,SD,2026-12-02T13:29:06-05:00,Hyde County South Dakota official election results county auditor archive,observed_link_candidate
+us:vt:priority-roster:jamaica,VT,2026-12-02T13:29:06-05:00,Jamaica Vermont official election results town clerk archive,observed_link_candidate
+us:wa:census-county:53041,WA,2026-12-02T13:29:06-05:00,Lewis County Washington official election results November 2026 current,completed_no_new_urls
+us:wi:ltsb2026:bayfield-delta-f27017c529539575,WI,2026-12-02T13:29:06-05:00,Town of Delta Bayfield County Wisconsin official election results clerk,observed_link_candidate
+us:wv:census-county:54085,WV,2026-12-02T13:29:06-05:00,Ritchie County West Virginia official election results county clerk archive 2026,observed_link_candidate
+us:wy:census-county:56013,WY,2026-12-02T13:29:06-05:00,Fremont County Wyoming official 2026 general election results county clerk,observed_link_candidate
+us:al:census-county:01031,AL,2026-12-02T13:29:06-05:00,Coffee County Alabama official 2026 election results probate county results,observed_link_candidate
+us:ar:census-county:05149,AR,2026-12-02T13:29:06-05:00,Yell County Arkansas official 2026 election results county clerk current,completed_no_new_urls
+us:de:census-county:10003,DE,2026-12-02T13:29:06-05:00,New Castle County Delaware official 2026 election results county department,completed_no_new_urls
+us:hi:census-county:15009,HI,2026-12-02T13:29:06-05:00,Maui County Hawaii official 2026 general election results county clerk archive,completed_no_new_urls
+us:id:census-county:16009,ID,2026-12-02T13:29:06-05:00,Benewah County Idaho official 2026 general election results county clerk,observed_link_candidate
+us:il:census-county:17071,IL,2026-12-02T13:29:06-05:00,Henderson County Illinois official election results county clerk archive 2026,observed_link_candidate
+us:in:census-county:18099,IN,2026-12-02T13:29:06-05:00,Marshall County Indiana official election results clerk archive 2026,completed_no_new_urls
+us:ks:census-county:20075,KS,2026-12-02T13:29:06-05:00,Hamilton County Kansas official 2026 election results county clerk archive,observed_link_candidate
+us:ky:census-county:21041,KY,2026-12-02T13:29:06-05:00,Carroll County Kentucky official 2026 election results county clerk vendor archive,observed_link_candidate
+us:mi:county:lake,MI,2026-12-02T13:29:06-05:00,Lake County Michigan official 2026 election results clerk archive,observed_link_candidate
+us:mn:census-county:27067,MN,2026-12-02T13:29:06-05:00,Kandiyohi County Minnesota official 2026 election results auditor archive,observed_link_candidate
