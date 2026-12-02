@@ -5997,3 +5997,23 @@ us:ky:census-county:21043,KY,2026-12-02T17:21:48-05:00,Carter County Kentucky of
 us:mi:county:lapeer,MI,2026-12-02T17:21:48-05:00,Lapeer County Michigan official election results clerk archive,observed_link_candidate
 us:mn:census-county:27069,MN,2026-12-02T17:21:48-05:00,Kittson County Minnesota official election results auditor archive,observed_link_candidate
 us:nd:census-county:38001,ND,2026-12-02T17:21:48-05:00,Adams County North Dakota official election results auditor archive,observed_link_candidate
+us:ne:census-county:31021,NE,2026-12-02T18:24:28-05:00,Burt County Nebraska official election results county clerk archive,observed_link_candidate
+us:sc:census-county:45015,SC,2026-12-02T18:24:28-05:00,Berkeley County South Carolina official election results county vendor dashboard,observed_link_candidate
+us:sd:census-county:46071,SD,2026-12-02T18:24:28-05:00,Jackson County South Dakota official election results county auditor archive,observed_link_candidate
+us:vt:priority-roster:jay,VT,2026-12-02T18:24:28-05:00,Jay Vermont official election results town clerk archive,observed_link_candidate
+us:wa:census-county:53043,WA,2026-12-02T18:24:28-05:00,Lincoln County Washington official election results auditor archive,observed_link_candidate
+us:wi:ltsb2026:bayfield-drummond-24cbdd637dbb7e99,WI,2026-12-02T18:24:28-05:00,Town of Drummond Bayfield County Wisconsin official election results clerk,observed_link_candidate
+us:wv:census-county:54087,WV,2026-12-02T18:24:28-05:00,Roane County West Virginia official election results county clerk archive,observed_link_candidate
+us:wy:census-county:56015,WY,2026-12-02T18:24:28-05:00,Goshen County Wyoming official election results clerk dashboard,observed_link_candidate
+us:az:census-county:04013,AZ,2026-12-02T18:24:28-05:00,Maricopa County Arizona official election results archive,observed_link_candidate
+us:ca:census-county:06061,CA,2026-12-02T18:24:28-05:00,Placer County California official election results archive dashboard,observed_link_candidate
+us:co:census-county:08035,CO,2026-12-02T18:24:28-05:00,Douglas County Colorado official election results archive,observed_link_candidate
+us:ct:municipality:voluntown,CT,2026-12-02T18:24:28-05:00,Voluntown Connecticut official election results town clerk,observed_link_candidate
+us:fl:census-county:12029,FL,2026-12-02T18:24:28-05:00,Dixie County Florida official election results supervisor elections archive,observed_link_candidate
+us:ga:census-county:13303,GA,2026-12-02T18:24:28-05:00,Washington County Georgia official election results elections office archive,observed_link_candidate
+us:ia:census-county:19089,IA,2026-12-02T18:24:28-05:00,Howard County Iowa official election results auditor archive,observed_link_candidate
+us:la:census-county:22025,LA,2026-12-02T18:24:28-05:00,Catahoula Parish Louisiana official election results clerk archive,observed_link_candidate
+us:ma:priority-roster:hopkinton,MA,2026-12-02T18:24:28-05:00,Hopkinton Massachusetts official election results town clerk archive alternative,completed_no_new_urls
+us:md:census-county:24027,MD,2026-12-02T18:24:28-05:00,Howard County Maryland official election results board elections archive,observed_link_candidate
+us:me:municipality:hampden,ME,2026-12-02T18:24:28-05:00,Hampden Maine official election results town clerk archive,observed_link_candidate
+us:mt:census-county:30103,MT,2026-12-02T18:24:28-05:00,Treasure County Montana official election results clerk recorder,observed_link_candidate
