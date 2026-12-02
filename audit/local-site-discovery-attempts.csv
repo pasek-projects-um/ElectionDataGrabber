@@ -5778,3 +5778,23 @@ us:md:census-county:24015,MD,2026-11-28T00:24:50-05:00,Cecil County Maryland off
 us:mn:census-county:27059,MN,2026-11-28T00:24:50-05:00,Isanti County Minnesota official election results archive | site:co.isanti.mn.us election results,observed_link_candidate
 us:mo:census-county:29510,MO,2026-11-28T00:24:50-05:00,St. Louis city Missouri official election results archive | site:stlouis-mo.gov government elections results archive,observed_link_candidate
 us:ms:census-county:28055,MS,2026-11-28T00:24:50-05:00,Issaquena County Mississippi official election results archive | site:issaquenacounty.com election results,observed_link_candidate
+us:ak:priority-roster:central,AK,2026-12-02T00:27:30-05:00,Alaska Division of Elections official election results archive,completed_no_new_urls
+us:dc:priority-roster:central,DC,2026-12-02T00:27:30-05:00,District of Columbia Board of Elections official election results archive,completed_no_new_urls
+us:mt:census-county:30095,MT,2026-12-02T00:27:30-05:00,Stillwater County Montana official election results archive clerk recorder,completed_no_new_urls
+us:nc:census-county:37003,NC,2026-12-02T00:27:30-05:00,Alexander County North Carolina official election results archive board elections,completed_no_new_urls
+us:nh:priority-roster:henniker,NH,2026-12-02T00:27:30-05:00,Henniker New Hampshire official election results town archive | site:henniker.org election results archive Henniker NH,observed_link_candidate
+us:nj:census-county:34025,NJ,2026-12-02T00:27:30-05:00,Monmouth County New Jersey official election results archive clerk,completed_no_new_urls
+us:nm:census-county:35059,NM,2026-12-02T00:27:30-05:00,Union County New Mexico official election results archive clerk | site:unioncountynm.gov election results clerk,completed_no_new_urls
+us:nv:census-county:32027,NV,2026-12-02T00:27:30-05:00,Pershing County Nevada official election results archive clerk | site:pershingcountynv.gov election results clerk,completed_no_new_urls
+us:ny:census-county:36081,NY,2026-12-02T00:27:30-05:00,Queens County New York official election results archive board elections,completed_no_new_urls
+us:oh:county:clermont,OH,2026-12-02T00:27:30-05:00,Clermont County Ohio official election results archive board elections | site:boe.clermontcountyohio.gov election results archive,completed_no_new_urls
+us:ok:census-county:40045,OK,2026-12-02T00:27:30-05:00,Ellis County Oklahoma official election results archive election board,completed_no_new_urls
+us:al:census-county:01023,AL,2026-12-02T00:27:30-05:00,Choctaw County Alabama official election results archive probate | site:choctawcounty-al.gov election results election,completed_no_new_urls
+us:ar:census-county:05141,AR,2026-12-02T00:27:30-05:00,Van Buren County Arkansas official election results archive clerk | site:vanburencountyar.com election results county clerk,completed_no_new_urls
+us:de:census-county:10001,DE,2026-12-02T00:27:30-05:00,Kent County Delaware official election results archive,completed_no_new_urls
+us:hi:census-county:15001,HI,2026-12-02T00:27:30-05:00,Hawaii County Hawaii official election results archive elections division,completed_no_new_urls
+us:id:census-county:16003,ID,2026-12-02T00:27:30-05:00,Adams County Idaho official election results archive clerk,completed_no_new_urls
+us:il:census-county:17063,IL,2026-12-02T00:27:30-05:00,Grundy County Illinois official election results archive clerk | site:grundycountyil.gov election results clerk,completed_no_new_urls
+us:in:census-county:18091,IN,2026-12-02T00:27:30-05:00,LaPorte County Indiana official election results archive clerk,completed_no_new_urls
+us:ks:census-county:20067,KS,2026-12-02T00:27:30-05:00,Grant County Kansas official election results archive clerk | site:grantcoks.org election results archive,observed_link_candidate
+us:ky:census-county:21033,KY,2026-12-02T00:27:30-05:00,Caldwell County Kentucky official election results archive clerk,completed_no_new_urls
