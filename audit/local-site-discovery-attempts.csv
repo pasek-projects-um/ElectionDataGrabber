@@ -5878,3 +5878,22 @@ us:ks:census-county:20071,KS,2026-12-02T07:14:50-05:00,Greeley County Kansas off
 us:ky:census-county:21037,KY,2026-12-02T07:14:50-05:00,Campbell County Kentucky official election results 2026 clerk archive,observed_link_candidate
 us:mo:census-county:29001,MO,2026-12-02T07:14:50-05:00,Adair County Missouri official election results 2026 county clerk archive,observed_link_candidate
 us:ms:census-county:28059,MS,2026-12-02T07:14:50-05:00,Jackson County Mississippi official election results 2026 election commission archive,observed_link_candidate
+us:ne:census-county:31017,NE,2026-12-02T08:51:17-05:00,Brown County Nebraska official election results clerk archive,observed_link_candidate
+us:sc:census-county:45011,SC,2026-12-02T08:51:17-05:00,Barnwell County South Carolina official election results 2026,observed_link_candidate
+us:sd:census-county:46067,SD,2026-12-02T08:51:17-05:00,Hutchinson County South Dakota official election results auditor,completed_no_new_urls
+us:vt:priority-roster:isle-la-motte,VT,2026-12-02T08:51:17-05:00,Isle La Motte Vermont official election results town clerk,observed_link_candidate
+us:wa:census-county:53039,WA,2026-12-02T08:51:17-05:00,Klickitat County Washington official election results 2026 archive,completed_no_new_urls
+us:wi:ltsb2026:bayfield-clover-dae0dd56667db055,WI,2026-12-02T08:51:17-05:00,Town of Clover Bayfield County Wisconsin official election results clerk,observed_link_candidate
+us:wv:census-county:54083,WV,2026-12-02T08:51:17-05:00,Randolph County West Virginia official election results 2026 county clerk,completed_no_new_urls
+us:wy:census-county:56011,WY,2026-12-02T08:51:17-05:00,Crook County Wyoming official election results 2026 county clerk,observed_link_candidate
+us:az:census-county:04007,AZ,2026-12-02T08:51:17-05:00,Gila County Arizona official election results archive alternative,observed_link_candidate
+us:ca:census-county:06055,CA,2026-12-02T08:51:17-05:00,Napa County California official election results 2026 registrar,observed_link_candidate
+us:co:census-county:08029,CO,2026-12-02T08:51:17-05:00,Delta County Colorado official election results 2026 clerk,observed_link_candidate
+us:ct:municipality:trumbull,CT,2026-12-02T08:51:17-05:00,Trumbull Connecticut official election results town clerk archive,observed_link_candidate
+us:fl:census-county:12021,FL,2026-12-02T08:51:17-05:00,Collier County Florida official election results 2026 supervisor elections,observed_link_candidate
+us:ga:census-county:13297,GA,2026-12-02T08:51:17-05:00,Walton County Georgia official election results 2026 elections office,observed_link_candidate
+us:ia:census-county:19083,IA,2026-12-02T08:51:17-05:00,Hardin County Iowa official election results 2026 auditor,observed_link_candidate
+us:la:census-county:22019,LA,2026-12-02T08:51:17-05:00,Calcasieu Parish Louisiana official election results 2026 clerk archive,completed_no_new_urls
+us:ma:priority-roster:holliston,MA,2026-12-02T08:51:17-05:00,Holliston Massachusetts official election results town clerk archive,observed_link_candidate
+us:md:census-county:24021,MD,2026-12-02T08:51:17-05:00,Frederick County Maryland official election results 2026 alternative archive,completed_no_new_urls
+us:me:municipality:greenwood,ME,2026-12-02T08:51:17-05:00,Greenwood Maine official election results town clerk,observed_link_candidate
