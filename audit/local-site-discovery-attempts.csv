@@ -5957,3 +5957,23 @@ us:ks:census-county:20075,KS,2026-12-02T13:29:06-05:00,Hamilton County Kansas of
 us:ky:census-county:21041,KY,2026-12-02T13:29:06-05:00,Carroll County Kentucky official 2026 election results county clerk vendor archive,observed_link_candidate
 us:mi:county:lake,MI,2026-12-02T13:29:06-05:00,Lake County Michigan official 2026 election results clerk archive,observed_link_candidate
 us:mn:census-county:27067,MN,2026-12-02T13:29:06-05:00,Kandiyohi County Minnesota official 2026 election results auditor archive,observed_link_candidate
+us:mt:census-county:30101,MT,2026-12-02T16:17:19-05:00,Toole County Montana official election results clerk archive,observed_link_candidate
+us:nc:census-county:37009,NC,2026-12-02T16:17:19-05:00,Ashe County North Carolina official election results board archive,observed_link_candidate
+us:nh:priority-roster:hinsdale,NH,2026-12-02T16:17:19-05:00,Hinsdale New Hampshire official election results town clerk archive,observed_link_candidate
+us:nj:census-county:34031,NJ,2026-12-02T16:17:19-05:00,Passaic County New Jersey official 2026 election results vendor archive alternative,completed_no_new_urls
+us:nm:census-county:35003,NM,2026-12-02T16:17:19-05:00,Catron County New Mexico official election results clerk archive,observed_link_candidate
+us:nv:census-county:32033,NV,2026-12-02T16:17:19-05:00,White Pine County Nevada official historical election results vendor dashboard archive,completed_no_new_urls
+us:ny:census-county:36087,NY,2026-12-02T16:17:19-05:00,Rockland County New York official 2026 election results dashboard historical archive,completed_no_new_urls
+us:oh:county:coshocton,OH,2026-12-02T16:17:19-05:00,Coshocton County Ohio official 2026 election results vendor dashboard,observed_link_candidate
+us:ok:census-county:40051,OK,2026-12-02T16:17:19-05:00,Grady County Oklahoma official election results board archive,completed_no_new_urls
+us:az:census-county:04011,AZ,2026-12-02T16:17:19-05:00,Greenlee County Arizona official election results historical archive alternative,observed_link_candidate
+us:ca:census-county:06059,CA,2026-12-02T16:17:19-05:00,Orange County California official election results registrar archive,observed_link_candidate
+us:co:census-county:08033,CO,2026-12-02T16:17:19-05:00,Dolores County Colorado official 2026 election results clerk dashboard,completed_no_new_urls
+us:ct:municipality:vernon,CT,2026-12-02T16:17:19-05:00,Vernon Connecticut official town election results registrar archive,observed_link_candidate
+us:fl:census-county:12027,FL,2026-12-02T16:17:19-05:00,DeSoto County Florida official supervisor election results archive 2026,observed_link_candidate
+us:ga:census-county:13301,GA,2026-12-02T16:17:19-05:00,Warren County Georgia official election results board archive,observed_link_candidate
+us:ia:census-county:19087,IA,2026-12-02T16:17:19-05:00,Henry County Iowa official election results archive alternative,observed_link_candidate
+us:la:census-county:22023,LA,2026-12-02T16:17:19-05:00,Cameron Parish Louisiana official election results current historical archive,observed_link_candidate
+us:ma:priority-roster:hopedale,MA,2026-12-02T16:17:19-05:00,Hopedale Massachusetts official election results town clerk archive,observed_link_candidate
+us:md:census-county:24025,MD,2026-12-02T16:17:19-05:00,Harford County Maryland official election results archive alternative,completed_no_new_urls
+us:me:municipality:hallowell,ME,2026-12-02T16:17:19-05:00,Hallowell Maine official election results city clerk archive,observed_link_candidate
