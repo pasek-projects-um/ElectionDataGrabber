@@ -5818,3 +5818,23 @@ us:ga:census-county:13293,GA,2026-12-02T01:45:00-05:00,Upson County Georgia offi
 us:ia:census-county:19079,IA,2026-12-02T01:45:00-05:00,Hamilton County Iowa official election results archive auditor,completed_no_new_urls
 us:md:census-county:24017,MD,2026-12-02T01:45:00-05:00,Charles County Maryland official election results archive board,observed_link_candidate
 us:mn:census-county:27061,MN,2026-12-02T01:45:00-05:00,Itasca County Minnesota official election results archive auditor,observed_link_candidate
+us:mo:priority-roster:kansas-city-election-board,MO,2026-12-02T05:06:20-05:00,Kansas City Board of Election Commissioners official election results archive,observed_link_candidate
+us:ms:census-county:28057,MS,2026-12-02T05:06:20-05:00,Itawamba County Mississippi official election results archive,completed_no_new_urls
+us:nd:census-county:38101,ND,2026-12-02T05:06:20-05:00,Ward County North Dakota official election results archive,observed_link_candidate
+us:ne:census-county:31015,NE,2026-12-02T05:06:20-05:00,Boyd County Nebraska official election results archive,observed_link_candidate
+us:sc:census-county:45009,SC,2026-12-02T05:06:20-05:00,Bamberg County South Carolina official election results archive,observed_link_candidate
+us:sd:census-county:46065,SD,2026-12-02T05:06:20-05:00,Hughes County South Dakota official election results archive,completed_no_new_urls
+us:vt:priority-roster:irasburg,VT,2026-12-02T05:06:20-05:00,Irasburg Vermont official election results town clerk,completed_no_new_urls
+us:wa:census-county:53037,WA,2026-12-02T05:06:20-05:00,Kittitas County Washington official election results archive,completed_no_new_urls
+us:wi:ltsb2026:bayfield-cable-ec26743f51b72d3f,WI,2026-12-02T05:06:20-05:00,Town of Cable Bayfield County Wisconsin official election results,observed_link_candidate
+us:wv:census-county:54081,WV,2026-12-02T05:06:20-05:00,Raleigh County West Virginia official election results archive,completed_no_new_urls
+us:wy:census-county:56009,WY,2026-12-02T05:06:20-05:00,Converse County Wyoming official election results archive,observed_link_candidate
+us:al:census-county:01025,AL,2026-12-02T05:06:20-05:00,Clarke County Alabama official election results archive,completed_no_new_urls
+us:ar:census-county:05143,AR,2026-12-02T05:06:20-05:00,Washington County Arkansas official election results archive,completed_no_new_urls
+us:de:census-county:10003,DE,2026-12-02T05:06:20-05:00,New Castle County Delaware official election results archive,completed_no_new_urls
+us:hi:census-county:15009,HI,2026-12-02T05:06:20-05:00,Maui County Hawaii official election results archive,completed_no_new_urls
+us:id:census-county:16005,ID,2026-12-02T05:06:20-05:00,Bannock County Idaho official election results archive,observed_link_candidate
+us:il:census-county:17065,IL,2026-12-02T05:06:20-05:00,Hamilton County Illinois official election results archive,observed_link_candidate
+us:in:census-county:18093,IN,2026-12-02T05:06:20-05:00,Lawrence County Indiana official election results archive,completed_no_new_urls
+us:ks:census-county:20069,KS,2026-12-02T05:06:20-05:00,Gray County Kansas official election results archive,observed_link_candidate
+us:ky:census-county:21035,KY,2026-12-02T05:06:20-05:00,Calloway County Kentucky official election results archive,completed_no_new_urls
