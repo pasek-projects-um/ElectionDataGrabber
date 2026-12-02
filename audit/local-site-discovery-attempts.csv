@@ -5977,3 +5977,23 @@ us:la:census-county:22023,LA,2026-12-02T16:17:19-05:00,Cameron Parish Louisiana 
 us:ma:priority-roster:hopedale,MA,2026-12-02T16:17:19-05:00,Hopedale Massachusetts official election results town clerk archive,observed_link_candidate
 us:md:census-county:24025,MD,2026-12-02T16:17:19-05:00,Harford County Maryland official election results archive alternative,completed_no_new_urls
 us:me:municipality:hallowell,ME,2026-12-02T16:17:19-05:00,Hallowell Maine official election results city clerk archive,observed_link_candidate
+us:mo:census-county:29005,MO,2026-12-02T17:21:48-05:00,Atchison County Missouri official election results clerk archive,observed_link_candidate
+us:ms:census-county:28063,MS,2026-12-02T17:21:48-05:00,Jefferson County Mississippi official election results commission archive,observed_link_candidate
+us:or:census-county:41061,OR,2026-12-02T17:21:48-05:00,Union County Oregon official election results clerk archive,observed_link_candidate
+us:pa:county:jefferson,PA,2026-12-02T17:21:48-05:00,Jefferson County Pennsylvania official 2026 election results vendor dashboard alternative,completed_no_new_urls
+us:ri:priority-roster:north-providence,RI,2026-12-02T17:21:48-05:00,North Providence Rhode Island official 2026 municipal election results archive alternative,observed_link_candidate
+us:tn:census-county:47009,TN,2026-12-02T17:21:48-05:00,Blount County Tennessee official election results commission archive,observed_link_candidate
+us:tx:census-county:48199,TX,2026-12-02T17:21:48-05:00,Hardin County Texas official election results clerk archive,observed_link_candidate
+us:ut:census-county:49021,UT,2026-12-02T17:21:48-05:00,Iron County Utah official 2026 election results dashboard archive alternative,observed_link_candidate
+us:va:census-county:51570,VA,2026-12-02T17:21:48-05:00,Colonial Heights Virginia official election results registrar archive,observed_link_candidate
+us:al:census-county:01033,AL,2026-12-02T17:21:48-05:00,Colbert County Alabama official election results probate archive,observed_link_candidate
+us:ar:census-county:05001,AR,2026-12-02T17:21:48-05:00,Arkansas County Arkansas official election results clerk archive,observed_link_candidate
+us:de:census-county:10005,DE,2026-12-02T17:21:48-05:00,Sussex County Delaware official county election results municipal archive alternative,completed_no_new_urls
+us:id:census-county:16011,ID,2026-12-02T17:21:48-05:00,Bingham County Idaho official election results archive county clerk alternative,completed_no_new_urls
+us:il:census-county:17073,IL,2026-12-02T17:21:48-05:00,Henry County Illinois official election results clerk archive,observed_link_candidate
+us:in:census-county:18101,IN,2026-12-02T17:21:48-05:00,Martin County Indiana official county election results archive alternative,completed_no_new_urls
+us:ks:census-county:20077,KS,2026-12-02T17:21:48-05:00,Harper County Kansas official election results clerk archive,observed_link_candidate
+us:ky:census-county:21043,KY,2026-12-02T17:21:48-05:00,Carter County Kentucky official election results clerk archive,observed_link_candidate
+us:mi:county:lapeer,MI,2026-12-02T17:21:48-05:00,Lapeer County Michigan official election results clerk archive,observed_link_candidate
+us:mn:census-county:27069,MN,2026-12-02T17:21:48-05:00,Kittson County Minnesota official election results auditor archive,observed_link_candidate
+us:nd:census-county:38001,ND,2026-12-02T17:21:48-05:00,Adams County North Dakota official election results auditor archive,observed_link_candidate
