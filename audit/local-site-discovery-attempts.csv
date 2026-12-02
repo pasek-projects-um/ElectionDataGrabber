@@ -5798,3 +5798,23 @@ us:il:census-county:17063,IL,2026-12-02T00:27:30-05:00,Grundy County Illinois of
 us:in:census-county:18091,IN,2026-12-02T00:27:30-05:00,LaPorte County Indiana official election results archive clerk,completed_no_new_urls
 us:ks:census-county:20067,KS,2026-12-02T00:27:30-05:00,Grant County Kansas official election results archive clerk | site:grantcoks.org election results archive,observed_link_candidate
 us:ky:census-county:21033,KY,2026-12-02T00:27:30-05:00,Caldwell County Kentucky official election results archive clerk,completed_no_new_urls
+us:la:census-county:22015,LA,2026-12-02T01:45:00-05:00,Bossier Parish Louisiana official election results archive clerk,completed_no_new_urls
+us:ma:priority-roster:holden,MA,2026-12-02T01:45:00-05:00,Holden Massachusetts official election results archive town clerk,observed_link_candidate
+us:me:municipality:greene,ME,2026-12-02T01:45:00-05:00,Greene Maine official election results archive town clerk | site:townofgreene.net election results Greene Maine,completed_no_new_urls
+us:mi:county:kalkaska,MI,2026-12-02T01:45:00-05:00,Kalkaska County Michigan official election results archive clerk,completed_no_new_urls
+us:or:census-county:41055,OR,2026-12-02T01:45:00-05:00,Sherman County Oregon official election results archive clerk,completed_no_new_urls
+us:pa:county:greene,PA,2026-12-02T01:45:00-05:00,Greene County Pennsylvania official election results archive elections,observed_link_candidate
+us:ri:priority-roster:new-shoreham,RI,2026-12-02T01:45:00-05:00,New Shoreham Rhode Island official election results archive town clerk,completed_no_new_urls
+us:tn:census-county:47003,TN,2026-12-02T01:45:00-05:00,Bedford County Tennessee official election results archive commission,completed_no_new_urls
+us:tx:census-county:48193,TX,2026-12-02T01:45:00-05:00,Hamilton County Texas official election results archive clerk | site:hamiltoncountytx.org elections results,completed_no_new_urls
+us:ut:census-county:49015,UT,2026-12-02T01:45:00-05:00,Emery County Utah official election results archive clerk | site:emerycounty.com election results clerk,observed_link_candidate
+us:va:census-county:51530,VA,2026-12-02T01:45:00-05:00,Buena Vista Virginia official election results archive registrar | site:buenavistava.org registrar election results,completed_no_new_urls
+us:az:census-county:04001,AZ,2026-12-02T01:45:00-05:00,Apache County Arizona official election results archive recorder | site:apachecountyaz.gov election results,observed_link_candidate
+us:ca:census-county:06051,CA,2026-12-02T01:45:00-05:00,Mono County California official election results archive elections | site:monocounty.ca.gov elections results archive,observed_link_candidate
+us:co:census-county:08025,CO,2026-12-02T01:45:00-05:00,Crowley County Colorado official election results archive clerk | site:crowleycounty.colorado.gov election results clerk,completed_no_new_urls
+us:ct:municipality:tolland,CT,2026-12-02T01:45:00-05:00,Tolland Connecticut official election results archive town clerk | site:tollandct.gov election results registrar,completed_no_new_urls
+us:fl:census-county:12017,FL,2026-12-02T01:45:00-05:00,Citrus County Florida official election results archive supervisor | site:votecitrus.gov election results archive,observed_link_candidate
+us:ga:census-county:13293,GA,2026-12-02T01:45:00-05:00,Upson County Georgia official election results archive board,observed_link_candidate
+us:ia:census-county:19079,IA,2026-12-02T01:45:00-05:00,Hamilton County Iowa official election results archive auditor,completed_no_new_urls
+us:md:census-county:24017,MD,2026-12-02T01:45:00-05:00,Charles County Maryland official election results archive board,observed_link_candidate
+us:mn:census-county:27061,MN,2026-12-02T01:45:00-05:00,Itasca County Minnesota official election results archive auditor,observed_link_candidate
