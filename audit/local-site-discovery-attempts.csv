@@ -6057,3 +6057,23 @@ us:ma:priority-roster:hubbardston,MA,2026-12-02T22:37:24-05:00,Hubbardston Massa
 us:md:census-county:24029,MD,2026-12-02T22:37:24-05:00,Kent County Maryland official election results board archive,observed_link_candidate
 us:me:municipality:hancock,ME,2026-12-02T22:37:24-05:00,Hancock Maine official election results town clerk municipal archive,observed_link_candidate
 us:mt:census-county:30105,MT,2026-12-02T22:37:24-05:00,Valley County Montana official election results clerk vendor dashboard,observed_link_candidate
+us:ne:census-county:31023,NE,2026-12-02T23:50:48-05:00,Butler County Nebraska official election results clerk archive,observed_link_candidate
+us:sc:census-county:45017,SC,2026-12-02T23:50:48-05:00,Calhoun County South Carolina official election results office archive,observed_link_candidate
+us:sd:census-county:46073,SD,2026-12-02T23:50:48-05:00,Jerauld County South Dakota official election results auditor archive,observed_link_candidate
+us:vt:priority-roster:jericho,VT,2026-12-02T23:50:48-05:00,Jericho Vermont official election results town clerk archive,observed_link_candidate
+us:wa:census-county:53045,WA,2026-12-02T23:50:48-05:00,Mason County Washington official election results auditor archive,incomplete_access_blocked
+us:wi:ltsb2026:bayfield-eileen-6445853f880d1861,WI,2026-12-02T23:50:48-05:00,Town of Eileen Wisconsin official election results clerk county archive,observed_link_candidate
+us:wv:census-county:54089,WV,2026-12-02T23:50:48-05:00,Summers County West Virginia official election results clerk archive,observed_link_candidate
+us:wy:census-county:56017,WY,2026-12-02T23:50:48-05:00,Hot Springs County Wyoming official election results clerk archive,observed_link_candidate
+us:al:census-county:01037,AL,2026-12-02T23:50:48-05:00,Coosa County Alabama official election results probate judge archive,observed_link_candidate
+us:ar:census-county:05005,AR,2026-12-02T23:50:48-05:00,Baxter County Arkansas official election results clerk archive,completed_no_new_urls
+us:de:census-county:10003,DE,2026-12-02T23:50:48-05:00,New Castle County Delaware official election results archive | New Castle County Delaware Department of Elections historical results alternatives,observed_link_candidate
+us:id:census-county:16017,ID,2026-12-02T23:50:48-05:00,Bonner County Idaho official election results clerk vendor dashboard,observed_link_candidate
+us:il:census-county:17077,IL,2026-12-02T23:50:48-05:00,Jackson County Illinois official election results clerk archive,observed_link_candidate
+us:in:census-county:18105,IN,2026-12-02T23:50:48-05:00,Monroe County Indiana official election results clerk dashboard,observed_link_candidate
+us:ks:census-county:20081,KS,2026-12-02T23:50:48-05:00,Haskell County Kansas official election results clerk archive | Haskell County Kansas election returns county clerk,observed_link_candidate
+us:ky:census-county:21047,KY,2026-12-02T23:50:48-05:00,Christian County Kentucky official election results board clerk archive,observed_link_candidate
+us:mi:county:lenawee,MI,2026-12-02T23:50:48-05:00,Lenawee County Michigan official election results clerk archive,observed_link_candidate
+us:mn:census-county:27073,MN,2026-12-02T23:50:48-05:00,Lac qui Parle County Minnesota official election results auditor archive,observed_link_candidate
+us:mo:census-county:29009,MO,2026-12-02T23:50:48-05:00,Barry County Missouri official election results clerk vendor archive,observed_link_candidate
+us:ms:census-county:28067,MS,2026-12-02T23:50:48-05:00,Jones County Mississippi official election results circuit clerk archive,observed_link_candidate
