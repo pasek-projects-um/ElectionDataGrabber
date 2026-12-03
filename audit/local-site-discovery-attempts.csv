@@ -6157,3 +6157,23 @@ us:md:census-county:24033,MD,2026-12-03T04:21:53-05:00,Prince George's County Ma
 us:me:municipality:harrington,ME,2026-12-03T04:21:53-05:00,Harrington Maine official election results town clerk archive 2026,observed_link_candidate
 us:mi:county:luce,MI,2026-12-03T04:21:53-05:00,Luce County Michigan official election results clerk archive 2026,observed_link_candidate
 us:mt:census-county:30109,MT,2026-12-03T04:21:53-05:00,Wibaux County Montana official election results clerk archive 2026,observed_link_candidate
+us:nd:census-county:38103,ND,2026-12-03T05:55:39-05:00,Wells County North Dakota official elections results archive,observed_link_candidate
+us:or:census-county:41067,OR,2026-12-03T05:55:39-05:00,Washington County Oregon official elections results archive,observed_link_candidate
+us:pa:county:lancaster,PA,2026-12-03T05:55:39-05:00,Lancaster County Pennsylvania official elections results archive; site:electionresults.lancastercountypa.gov 2026 election,completed_no_new_urls
+us:ri:priority-roster:portsmouth,RI,2026-12-03T05:55:39-05:00,Portsmouth Rhode Island official election results archive; site:electionresults.ri.gov 2026 Portsmouth results,observed_link_candidate
+us:tn:census-county:47015,TN,2026-12-03T05:55:39-05:00,Cannon County Tennessee official election results archive,observed_link_candidate
+us:tx:census-county:48205,TX,2026-12-03T05:55:39-05:00,Hartley County Texas official election results elections,observed_link_candidate
+us:ut:census-county:49027,UT,2026-12-03T05:55:39-05:00,Millard County Utah official election results archive,observed_link_candidate
+us:va:census-county:51595,VA,2026-12-03T05:55:39-05:00,Emporia Virginia official election results registrar,observed_link_candidate
+us:az:census-county:04019,AZ,2026-12-03T05:55:39-05:00,Pima County Arizona official election results archive,observed_link_candidate
+us:ca:census-county:06069,CA,2026-12-03T05:55:39-05:00,San Benito County California official election results archive,completed_no_new_urls
+us:co:census-county:08043,CO,2026-12-03T05:55:39-05:00,Fremont County Colorado official election results archive,observed_link_candidate
+us:ct:municipality:waterbury,CT,2026-12-03T05:55:39-05:00,Waterbury Connecticut official election results town clerk,observed_link_candidate
+us:fl:census-county:12037,FL,2026-12-03T05:55:39-05:00,Franklin County Florida official election results archive,observed_link_candidate
+us:ga:census-county:13311,GA,2026-12-03T05:55:39-05:00,White County Georgia official election results elections,observed_link_candidate
+us:ia:census-county:19097,IA,2026-12-03T05:55:39-05:00,Jackson County Iowa official election results archive,observed_link_candidate
+us:la:census-county:22033,LA,2026-12-03T05:55:39-05:00,East Baton Rouge Parish Louisiana official election results archive,observed_link_candidate
+us:ma:priority-roster:huntington,MA,2026-12-03T05:55:39-05:00,Huntington Massachusetts official election results town clerk; site:huntingtonma.us election results,observed_link_candidate
+us:mn:census-county:27077,MN,2026-12-03T05:55:39-05:00,Lake of the Woods County Minnesota official election results archive,observed_link_candidate
+us:mo:census-county:29013,MO,2026-12-03T05:55:39-05:00,Bates County Missouri official election results archive,observed_link_candidate
+us:ms:census-county:28071,MS,2026-12-03T05:55:39-05:00,Lafayette County Mississippi official election results archive,observed_link_candidate
