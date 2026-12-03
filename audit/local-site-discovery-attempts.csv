@@ -6277,3 +6277,23 @@ us:ks:census-county:20091,KS,2026-12-03T14:53:51-05:00,Johnson County Kansas off
 us:ky:census-county:21057,KY,2026-12-03T14:53:51-05:00,Cumberland County Kentucky official election results archive,completed_no_new_urls
 us:md:census-county:24039,MD,2026-12-03T14:53:51-05:00,Somerset County Maryland official election results archive,completed_no_new_urls
 us:me:municipality:hartland,ME,2026-12-03T14:53:51-05:00,Hartland Maine official municipal election results archive,completed_no_new_urls
+us:mo:census-county:29017,MO,2026-12-03T15:40:44-05:00,Bollinger County Missouri official election results archive,completed_no_new_urls
+us:ms:census-county:28075,MS,2026-12-03T15:40:44-05:00,Lauderdale County Mississippi official election results archive,completed_no_new_urls
+us:nd:census-county:38007,ND,2026-12-03T15:40:44-05:00,Billings County North Dakota official election results archive,completed_no_new_urls
+us:or:census-county:41071,OR,2026-12-03T15:40:44-05:00,Yamhill County Oregon official election results archive,observed_link_candidate
+us:pa:county:lebanon,PA,2026-12-03T15:40:44-05:00,Lebanon County Pennsylvania official election results archive,completed_no_new_urls
+us:ri:priority-roster:richmond,RI,2026-12-03T15:40:44-05:00,Richmond Rhode Island official election results archive,completed_no_new_urls
+us:tn:census-county:47019,TN,2026-12-03T15:40:44-05:00,Carter County Tennessee official election results archive,completed_no_new_urls
+us:tx:census-county:48209,TX,2026-12-03T15:40:44-05:00,Hays County Texas official election results archive,observed_link_candidate
+us:ut:census-county:49033,UT,2026-12-03T15:40:44-05:00,Rich County Utah official election results archive,completed_no_new_urls
+us:va:census-county:51610,VA,2026-12-03T15:40:44-05:00,Falls Church Virginia official election results archive,observed_link_candidate
+us:az:census-county:04025,AZ,2026-12-03T15:40:44-05:00,Yavapai County Arizona official election results archive,observed_link_candidate
+us:ca:census-county:06075,CA,2026-12-03T15:40:44-05:00,San Francisco County California official election results archive,observed_link_candidate
+us:co:census-county:08049,CO,2026-12-03T15:40:44-05:00,Grand County Colorado official election results archive,observed_link_candidate
+us:ct:municipality:west-hartford,CT,2026-12-03T15:40:44-05:00,West Hartford Connecticut official election results archive,observed_link_candidate
+us:fl:census-county:12043,FL,2026-12-03T15:40:44-05:00,Glades County Florida official election results archive,completed_no_new_urls
+us:ga:census-county:13317,GA,2026-12-03T15:40:44-05:00,Wilkes County Georgia official election results archive,completed_no_new_urls
+us:ia:census-county:19103,IA,2026-12-03T15:40:44-05:00,Johnson County Iowa official election results archive,completed_no_new_urls
+us:la:census-county:22039,LA,2026-12-03T15:40:44-05:00,Evangeline Parish Louisiana official election results archive,completed_no_new_urls
+us:ma:priority-roster:lakeville,MA,2026-12-03T15:40:44-05:00,Lakeville Massachusetts official election results archive,observed_link_candidate
+us:mi:county:manistee,MI,2026-12-03T15:40:44-05:00,Manistee County Michigan official election results archive,observed_link_candidate
