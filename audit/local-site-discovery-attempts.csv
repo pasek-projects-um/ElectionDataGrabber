@@ -6177,3 +6177,23 @@ us:ma:priority-roster:huntington,MA,2026-12-03T05:55:39-05:00,Huntington Massach
 us:mn:census-county:27077,MN,2026-12-03T05:55:39-05:00,Lake of the Woods County Minnesota official election results archive,observed_link_candidate
 us:mo:census-county:29013,MO,2026-12-03T05:55:39-05:00,Bates County Missouri official election results archive,observed_link_candidate
 us:ms:census-county:28071,MS,2026-12-03T05:55:39-05:00,Lafayette County Mississippi official election results archive,observed_link_candidate
+us:ak:priority-roster:central,AK,2026-12-03T07:55:15-05:00,Alaska Division of Elections official 2026 results archive alternative,observed_link_candidate
+us:hi:census-county:15007,HI,2026-12-03T07:55:15-05:00,Kauai County Hawaii official election results 2026 archive,completed_no_new_urls
+us:ne:census-county:31027,NE,2026-12-03T07:55:15-05:00,Cedar County Nebraska official election results archive,observed_link_candidate
+us:sc:census-county:45021,SC,2026-12-03T07:55:15-05:00,Cherokee County South Carolina official election results 2026,observed_link_candidate
+us:sd:census-county:46077,SD,2026-12-03T07:55:15-05:00,Kingsbury County South Dakota official election results archive,observed_link_candidate
+us:vt:priority-roster:killington,VT,2026-12-03T07:55:15-05:00,Killington Vermont official election results town clerk archive,observed_link_candidate
+us:wa:census-county:53049,WA,2026-12-03T07:55:15-05:00,Pacific County Washington official election results archive 2026,completed_no_new_urls
+us:wi:ltsb2026:bayfield-hughes-c15c15de477a8110,WI,2026-12-03T07:55:15-05:00,Town of Hughes Bayfield County Wisconsin official election results clerk,observed_link_candidate
+us:wv:census-county:54093,WV,2026-12-03T07:55:15-05:00,Tucker County West Virginia official election results archive 2026,observed_link_candidate
+us:wy:census-county:56021,WY,2026-12-03T07:55:15-05:00,Laramie County Wyoming official election results archive alternative,observed_link_candidate
+us:al:census-county:01043,AL,2026-12-03T07:55:15-05:00,Cullman County Alabama official election results probate archive,observed_link_candidate
+us:ar:census-county:05011,AR,2026-12-03T07:55:15-05:00,Bradley County Arkansas official election results county clerk 2026,observed_link_candidate
+us:de:census-county:10003,DE,2026-12-03T07:55:15-05:00,New Castle County Delaware official 2026 election results alternative,completed_no_new_urls
+us:id:census-county:16023,ID,2026-12-03T07:55:15-05:00,Butte County Idaho official election results archive,observed_link_candidate
+us:il:census-county:17083,IL,2026-12-03T07:55:15-05:00,Jersey County Illinois official election results county clerk archive; site:jerseycountyclerk-il.gov elections,observed_link_candidate
+us:in:census-county:18111,IN,2026-12-03T07:55:15-05:00,Newton County Indiana official election results clerk 2026,observed_link_candidate
+us:ks:census-county:20087,KS,2026-12-03T07:55:15-05:00,Jefferson County Kansas official election results archive 2026,completed_no_new_urls
+us:ky:census-county:21053,KY,2026-12-03T07:55:15-05:00,Clinton County Kentucky official election results county clerk archive,completed_no_new_urls
+us:md:census-county:24035,MD,2026-12-03T07:55:15-05:00,Queen Anne's County Maryland official election results archive alternative,completed_no_new_urls
+us:me:municipality:harrison,ME,2026-12-03T07:55:15-05:00,Harrison Maine official election results town clerk municipal,observed_link_candidate
