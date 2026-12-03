@@ -6297,3 +6297,23 @@ us:ia:census-county:19103,IA,2026-12-03T15:40:44-05:00,Johnson County Iowa offic
 us:la:census-county:22039,LA,2026-12-03T15:40:44-05:00,Evangeline Parish Louisiana official election results archive,completed_no_new_urls
 us:ma:priority-roster:lakeville,MA,2026-12-03T15:40:44-05:00,Lakeville Massachusetts official election results archive,observed_link_candidate
 us:mi:county:manistee,MI,2026-12-03T15:40:44-05:00,Manistee County Michigan official election results archive,observed_link_candidate
+us:mn:census-county:27083,MN,2026-12-03T16:58:13-05:00,Lyon County Minnesota official election results alternative local county municipal archive,observed_link_candidate
+us:mt:census-county:30003,MT,2026-12-03T16:58:13-05:00,Big Horn County Montana official election results vendor dashboard archive,completed_no_new_urls
+us:ne:census-county:31031,NE,2026-12-03T16:58:13-05:00,Cherry County Nebraska official election results election office archive,observed_link_candidate
+us:sc:census-county:45025,SC,2026-12-03T16:58:13-05:00,Chesterfield County South Carolina official election results local archive,completed_no_new_urls
+us:sd:census-county:46083,SD,2026-12-03T16:58:13-05:00,Lincoln County South Dakota official election results archive election office,observed_link_candidate
+us:vt:priority-roster:landgrove,VT,2026-12-03T16:58:13-05:00,Landgrove Vermont official election results town archive 2026,observed_link_candidate
+us:wa:census-county:53053,WA,2026-12-03T16:58:13-05:00,Pierce County Washington official election results current past archive,completed_no_new_urls
+us:wi:ltsb2026:bayfield-kelly-dc293914d6fb25a4,WI,2026-12-03T16:58:13-05:00,Town of Kelly Wisconsin official election results Bayfield County archive,observed_link_candidate
+us:wv:census-county:54097,WV,2026-12-03T16:58:13-05:00,Upshur County West Virginia official election results archive dashboard,completed_no_new_urls
+us:wy:census-county:56023,WY,2026-12-03T16:58:13-05:00,Lincoln County Wyoming official 2026 election results alternative archive,observed_link_candidate
+us:al:census-county:01049,AL,2026-12-03T16:58:13-05:00,DeKalb County Alabama official election results data archive 2026,observed_link_candidate
+us:ar:census-county:05017,AR,2026-12-03T16:58:13-05:00,Chicot County Arkansas official election results county state archive,completed_no_new_urls
+us:de:census-county:10003,DE,2026-12-03T16:58:13-05:00,New Castle County Delaware official election results current historical archive,completed_no_new_urls
+us:hi:census-county:15009,HI,2026-12-03T16:58:13-05:00,Maui County Hawaii official election results current historical archive,completed_no_new_urls
+us:id:census-county:16029,ID,2026-12-03T16:58:13-05:00,Caribou County Idaho official election results current historical archive,observed_link_candidate
+us:il:census-county:17089,IL,2026-12-03T16:58:13-05:00,Kane County Illinois official election results current dashboard historical archive,observed_link_candidate
+us:in:census-county:18117,IN,2026-12-03T16:58:13-05:00,Orange County Indiana official clerk election results archive 2026,completed_no_new_urls
+us:ks:census-county:20093,KS,2026-12-03T16:58:13-05:00,Kearny County Kansas official election results county clerk archive 2026,completed_no_new_urls
+us:ky:census-county:21059,KY,2026-12-03T16:58:13-05:00,Daviess County Kentucky official election results local historical archive,observed_link_candidate
+us:md:census-county:24001,MD,2026-12-03T16:58:13-05:00,Allegany County Maryland official election results archive current reporting,observed_link_candidate
