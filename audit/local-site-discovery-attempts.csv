@@ -5838,7 +5838,6 @@ us:il:census-county:17065,IL,2026-12-02T05:06:20-05:00,Hamilton County Illinois 
 us:in:census-county:18093,IN,2026-12-02T05:06:20-05:00,Lawrence County Indiana official election results archive,completed_no_new_urls
 us:ks:census-county:20069,KS,2026-12-02T05:06:20-05:00,Gray County Kansas official election results archive,observed_link_candidate
 us:ky:census-county:21035,KY,2026-12-02T05:06:20-05:00,Calloway County Kentucky official election results archive,completed_no_new_urls
-
 us:mt:census-county:30097,MT,2026-12-02T06:27:50-05:00,Sweet Grass County Montana official election results archive,observed_link_candidate
 us:nc:census-county:37005,NC,2026-12-02T06:27:50-05:00,Alleghany County North Carolina official election results archive,observed_link_candidate
 us:nh:priority-roster:hill,NH,2026-12-02T06:27:50-05:00,Hill New Hampshire official election results town clerk archive,observed_link_candidate
@@ -5879,7 +5878,6 @@ us:ks:census-county:20071,KS,2026-12-02T07:14:50-05:00,Greeley County Kansas off
 us:ky:census-county:21037,KY,2026-12-02T07:14:50-05:00,Campbell County Kentucky official election results 2026 clerk archive,observed_link_candidate
 us:mo:census-county:29001,MO,2026-12-02T07:14:50-05:00,Adair County Missouri official election results 2026 county clerk archive,observed_link_candidate
 us:ms:census-county:28059,MS,2026-12-02T07:14:50-05:00,Jackson County Mississippi official election results 2026 election commission archive,observed_link_candidate
-us:nd:census-county:38103,ND,2026-12-02T08:51:17-05:00,Wells County North Dakota official election results auditor archive,observed_link_candidate
 us:ne:census-county:31017,NE,2026-12-02T08:51:17-05:00,Brown County Nebraska official election results clerk archive,observed_link_candidate
 us:sc:census-county:45011,SC,2026-12-02T08:51:17-05:00,Barnwell County South Carolina official election results 2026,observed_link_candidate
 us:sd:census-county:46067,SD,2026-12-02T08:51:17-05:00,Hutchinson County South Dakota official election results auditor,completed_no_new_urls
@@ -5899,7 +5897,6 @@ us:la:census-county:22019,LA,2026-12-02T08:51:17-05:00,Calcasieu Parish Louisian
 us:ma:priority-roster:holliston,MA,2026-12-02T08:51:17-05:00,Holliston Massachusetts official election results town clerk archive,observed_link_candidate
 us:md:census-county:24021,MD,2026-12-02T08:51:17-05:00,Frederick County Maryland official election results 2026 alternative archive,completed_no_new_urls
 us:me:municipality:greenwood,ME,2026-12-02T08:51:17-05:00,Greenwood Maine official election results town clerk,observed_link_candidate
-
 us:mt:census-county:30099,MT,2026-12-02T11:48:26-05:00,Teton County Montana official election results archive county clerk,observed_link_candidate
 us:nc:census-county:37007,NC,2026-12-02T11:48:26-05:00,Anson County North Carolina official election results board elections,observed_link_candidate
 us:nh:priority-roster:hillsborough,NH,2026-12-02T11:48:26-05:00,Hillsborough New Hampshire official election results archive,observed_link_candidate
