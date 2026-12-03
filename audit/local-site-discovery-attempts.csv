@@ -6037,3 +6037,23 @@ us:mi:county:leelanau,MI,2026-12-02T19:10:56-05:00,Leelanau County Michigan offi
 us:mn:census-county:27071,MN,2026-12-02T19:10:56-05:00,Koochiching County Minnesota official election results auditor archive,observed_link_candidate
 us:mo:census-county:29007,MO,2026-12-02T19:10:56-05:00,Audrain County Missouri official election results clerk archive,observed_link_candidate
 us:ms:census-county:28065,MS,2026-12-02T19:10:56-05:00,Jefferson Davis County Mississippi official election results commission archive,observed_link_candidate
+us:nd:census-county:38003,ND,2026-12-02T22:37:24-05:00,Barnes County North Dakota official election results auditor archive,observed_link_candidate
+us:or:census-county:41063,OR,2026-12-02T22:37:24-05:00,Wallowa County Oregon official election results clerk archive,observed_link_candidate
+us:pa:county:juniata,PA,2026-12-02T22:37:24-05:00,Juniata County Pennsylvania official election results board archive,observed_link_candidate
+us:ri:priority-roster:north-smithfield,RI,2026-12-02T22:37:24-05:00,North Smithfield Rhode Island official election results town clerk archive,observed_link_candidate
+us:tn:census-county:47011,TN,2026-12-02T22:37:24-05:00,Bradley County Tennessee official election results commission archive,observed_link_candidate
+us:tx:census-county:48201,TX,2026-12-02T22:37:24-05:00,Harris County Texas official election results clerk archive,observed_link_candidate
+us:ut:census-county:49023,UT,2026-12-02T22:37:24-05:00,Juab County Utah official election results clerk archive,observed_link_candidate
+us:va:census-county:51580,VA,2026-12-02T22:37:24-05:00,Covington Virginia official election results registrar archive,observed_link_candidate
+us:az:census-county:04015,AZ,2026-12-02T22:37:24-05:00,Mohave County Arizona official election results department archive,observed_link_candidate
+us:ca:census-county:06063,CA,2026-12-02T22:37:24-05:00,Plumas County California official election results registrar archive,observed_link_candidate
+us:co:census-county:08037,CO,2026-12-02T22:37:24-05:00,Eagle County Colorado official election results clerk vendor dashboard,observed_link_candidate
+us:ct:municipality:wallingford,CT,2026-12-02T22:37:24-05:00,Wallingford Connecticut official election results registrar archive,observed_link_candidate
+us:fl:census-county:12031,FL,2026-12-02T22:37:24-05:00,Duval County Florida official election results supervisor archive,observed_link_candidate
+us:ga:census-county:13305,GA,2026-12-02T22:37:24-05:00,Wayne County Georgia official election results board vendor dashboard,observed_link_candidate
+us:ia:census-county:19091,IA,2026-12-02T22:37:24-05:00,Humboldt County Iowa official election results auditor archive,observed_link_candidate
+us:la:census-county:22027,LA,2026-12-02T22:37:24-05:00,Claiborne Parish Louisiana official election results clerk archive,observed_link_candidate
+us:ma:priority-roster:hubbardston,MA,2026-12-02T22:37:24-05:00,Hubbardston Massachusetts official election results town clerk archive,observed_link_candidate
+us:md:census-county:24029,MD,2026-12-02T22:37:24-05:00,Kent County Maryland official election results board archive,observed_link_candidate
+us:me:municipality:hancock,ME,2026-12-02T22:37:24-05:00,Hancock Maine official election results town clerk municipal archive,observed_link_candidate
+us:mt:census-county:30105,MT,2026-12-02T22:37:24-05:00,Valley County Montana official election results clerk vendor dashboard,observed_link_candidate
