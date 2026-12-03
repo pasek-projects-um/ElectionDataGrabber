@@ -6137,3 +6137,23 @@ us:ga:census-county:13309,GA,2026-12-03T03:32:48-05:00,Wheeler County Georgia of
 us:ia:census-county:19095,IA,2026-12-03T03:32:48-05:00,Iowa County Iowa official election results auditor archive 2026,observed_link_candidate
 us:la:census-county:22031,LA,2026-12-03T03:32:48-05:00,De Soto Parish Louisiana official election results clerk archive 2026,observed_link_candidate
 us:ma:priority-roster:hull,MA,2026-12-03T03:32:48-05:00,Hull Massachusetts official election results town clerk archive 2026,observed_link_candidate
+us:nc:census-county:37015,NC,2026-12-03T04:21:53-05:00,Bertie County North Carolina official election results board elections archive 2026,observed_link_candidate
+us:nh:priority-roster:hooksett,NH,2026-12-03T04:21:53-05:00,Hooksett New Hampshire official election results town clerk archive 2026,observed_link_candidate
+us:nj:census-county:34037,NJ,2026-12-03T04:21:53-05:00,Sussex County New Jersey official election results clerk archive 2026,observed_link_candidate
+us:nm:census-county:35007,NM,2026-12-03T04:21:53-05:00,Colfax County New Mexico official election results clerk archive 2026,observed_link_candidate
+us:nv:census-county:32003,NV,2026-12-03T04:21:53-05:00,Clark County Nevada official election results registrar archive 2026,observed_link_candidate
+us:ny:census-county:36093,NY,2026-12-03T04:21:53-05:00,Schenectady County New York official election results board elections archive 2026,observed_link_candidate
+us:oh:county:darke,OH,2026-12-03T04:21:53-05:00,Darke County Ohio official election results board elections archive 2026,observed_link_candidate
+us:ok:census-county:40057,OK,2026-12-03T04:21:53-05:00,Harmon County Oklahoma official election results election board archive 2026,observed_link_candidate
+us:al:census-county:01041,AL,2026-12-03T04:21:53-05:00,Crenshaw County Alabama official election results probate archive 2026,observed_link_candidate
+us:ar:census-county:05009,AR,2026-12-03T04:21:53-05:00,Boone County Arkansas official election results county clerk archive 2026,observed_link_candidate
+us:de:census-county:10001,DE,2026-12-03T04:21:53-05:00,Kent County Delaware official election results department elections archive 2026,completed_no_new_urls
+us:id:census-county:16021,ID,2026-12-03T04:21:53-05:00,Boundary County Idaho official election results clerk archive 2026,observed_link_candidate
+us:il:census-county:17081,IL,2026-12-03T04:21:53-05:00,Jefferson County Illinois official election results county clerk archive 2026,completed_no_new_urls
+us:in:census-county:18109,IN,2026-12-03T04:21:53-05:00,Morgan County Indiana official election results clerk archive 2026,observed_link_candidate
+us:ks:census-county:20085,KS,2026-12-03T04:21:53-05:00,Jackson County Kansas official election results clerk archive 2026,observed_link_candidate
+us:ky:census-county:21051,KY,2026-12-03T04:21:53-05:00,Clay County Kentucky official election results county clerk archive 2026,observed_link_candidate
+us:md:census-county:24033,MD,2026-12-03T04:21:53-05:00,Prince George's County Maryland official election results board elections archive 2026,observed_link_candidate
+us:me:municipality:harrington,ME,2026-12-03T04:21:53-05:00,Harrington Maine official election results town clerk archive 2026,observed_link_candidate
+us:mi:county:luce,MI,2026-12-03T04:21:53-05:00,Luce County Michigan official election results clerk archive 2026,observed_link_candidate
+us:mt:census-county:30109,MT,2026-12-03T04:21:53-05:00,Wibaux County Montana official election results clerk archive 2026,observed_link_candidate
