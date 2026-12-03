@@ -6197,3 +6197,23 @@ us:ks:census-county:20087,KS,2026-12-03T07:55:15-05:00,Jefferson County Kansas o
 us:ky:census-county:21053,KY,2026-12-03T07:55:15-05:00,Clinton County Kentucky official election results county clerk archive,completed_no_new_urls
 us:md:census-county:24035,MD,2026-12-03T07:55:15-05:00,Queen Anne's County Maryland official election results archive alternative,completed_no_new_urls
 us:me:municipality:harrison,ME,2026-12-03T07:55:15-05:00,Harrison Maine official election results town clerk municipal,observed_link_candidate
+us:mi:county:mackinac,MI,2026-12-03T08:20:00-05:00,Mackinac County Michigan official election results archive,observed_link_candidate
+us:mt:census-county:30111,MT,2026-12-03T08:20:00-05:00,Yellowstone County Montana official election results archive,observed_link_candidate
+us:nc:census-county:37017,NC,2026-12-03T08:20:00-05:00,Bladen County North Carolina official election results archive,observed_link_candidate
+us:nh:priority-roster:hopkinton,NH,2026-12-03T08:20:00-05:00,Hopkinton New Hampshire official election results town clerk,observed_link_candidate
+us:nj:census-county:34039,NJ,2026-12-03T08:20:00-05:00,Union County New Jersey official election results archive alternate dashboard,observed_link_candidate
+us:nm:census-county:35009,NM,2026-12-03T08:20:00-05:00,Curry County New Mexico official election results county clerk current,completed_no_new_urls
+us:nv:census-county:32005,NV,2026-12-03T08:20:00-05:00,Douglas County Nevada official election results archive dashboard,observed_link_candidate
+us:ny:census-county:36095,NY,2026-12-03T08:20:00-05:00,Schoharie County New York official election results archive,observed_link_candidate
+us:oh:county:defiance,OH,2026-12-03T08:20:00-05:00,Defiance County Ohio official election results archive alternative,observed_link_candidate
+us:ok:census-county:40059,OK,2026-12-03T08:20:00-05:00,Harper County Oklahoma official election results current archive,observed_link_candidate
+us:az:census-county:04021,AZ,2026-12-03T08:20:00-05:00,Pinal County Arizona official election results archive dashboard,observed_link_candidate
+us:ca:census-county:06071,CA,2026-12-03T08:20:00-05:00,San Bernardino County California official election results archive data,observed_link_candidate
+us:co:census-county:08045,CO,2026-12-03T08:20:00-05:00,Garfield County Colorado official election results 2026 archive,observed_link_candidate
+us:ct:municipality:waterford,CT,2026-12-03T08:20:00-05:00,Waterford Connecticut official election results town clerk,observed_link_candidate
+us:fl:census-county:12039,FL,2026-12-03T08:20:00-05:00,Gadsden County Florida official election results archive dashboard,observed_link_candidate
+us:ga:census-county:13313,GA,2026-12-03T08:20:00-05:00,Whitfield County Georgia official election results board elections,observed_link_candidate
+us:ia:census-county:19099,IA,2026-12-03T08:20:00-05:00,Jasper County Iowa official election results archive current,observed_link_candidate
+us:la:census-county:22035,LA,2026-12-03T08:20:00-05:00,East Carroll Parish Louisiana official election results clerk,completed_no_new_urls
+us:ma:priority-roster:ipswich,MA,2026-12-03T08:20:00-05:00,Ipswich Massachusetts official election results town clerk archive,observed_link_candidate
+us:mn:census-county:27079,MN,2026-12-03T08:20:00-05:00,Le Sueur County Minnesota official election results archive,observed_link_candidate
