@@ -6257,3 +6257,23 @@ us:ma:priority-roster:kingston,MA,2026-12-03T10:42:45-05:00,Kingston Massachuset
 us:mi:county:macomb,MI,2026-12-03T10:42:45-05:00,Macomb County Michigan official election results archive,observed_link_candidate
 us:mn:census-county:27081,MN,2026-12-03T10:42:45-05:00,Lincoln County Minnesota official election results archive,observed_link_candidate
 us:mt:census-county:30001,MT,2026-12-03T10:42:45-05:00,Beaverhead County Montana official election results archive,observed_link_candidate
+us:ak:priority-roster:central,AK,2026-12-03T14:53:51-05:00,Central Alaska official election results archive,observed_link_candidate
+us:hi:census-county:15003,HI,2026-12-03T14:53:51-05:00,Honolulu County Hawaii official election results archive,observed_link_candidate
+us:nc:census-county:37019,NC,2026-12-03T14:53:51-05:00,Brunswick County North Carolina official election results archive,observed_link_candidate
+us:nh:priority-roster:hudson,NH,2026-12-03T14:53:51-05:00,Hudson New Hampshire official municipal election results archive,observed_link_candidate
+us:nj:census-county:34041,NJ,2026-12-03T14:53:51-05:00,Warren County New Jersey official election results archive,observed_link_candidate
+us:nm:census-county:35011,NM,2026-12-03T14:53:51-05:00,De Baca County New Mexico official election results archive,completed_no_new_urls
+us:nv:census-county:32007,NV,2026-12-03T14:53:51-05:00,Elko County Nevada official election results archive,completed_no_new_urls
+us:ny:census-county:36097,NY,2026-12-03T14:53:51-05:00,Schuyler County New York official election results archive,completed_no_new_urls
+us:oh:county:delaware,OH,2026-12-03T14:53:51-05:00,Delaware County Ohio official election results archive,completed_no_new_urls
+us:ok:census-county:40061,OK,2026-12-03T14:53:51-05:00,Haskell County Oklahoma official election results archive,completed_no_new_urls
+us:al:census-county:01047,AL,2026-12-03T14:53:51-05:00,Dallas County Alabama official election results archive,completed_no_new_urls
+us:ar:census-county:05015,AR,2026-12-03T14:53:51-05:00,Carroll County Arkansas official election results archive,completed_no_new_urls
+us:de:census-county:10001,DE,2026-12-03T14:53:51-05:00,Kent County Delaware official election results archive,completed_no_new_urls
+us:id:census-county:16027,ID,2026-12-03T14:53:51-05:00,Canyon County Idaho official election results archive,completed_no_new_urls
+us:il:census-county:17087,IL,2026-12-03T14:53:51-05:00,Johnson County Illinois official election results archive,completed_no_new_urls
+us:in:census-county:18115,IN,2026-12-03T14:53:51-05:00,Ohio County Indiana official election results archive,completed_no_new_urls
+us:ks:census-county:20091,KS,2026-12-03T14:53:51-05:00,Johnson County Kansas official election results archive,observed_link_candidate
+us:ky:census-county:21057,KY,2026-12-03T14:53:51-05:00,Cumberland County Kentucky official election results archive,completed_no_new_urls
+us:md:census-county:24039,MD,2026-12-03T14:53:51-05:00,Somerset County Maryland official election results archive,completed_no_new_urls
+us:me:municipality:hartland,ME,2026-12-03T14:53:51-05:00,Hartland Maine official municipal election results archive,completed_no_new_urls
