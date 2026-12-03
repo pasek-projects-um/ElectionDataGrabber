@@ -6077,3 +6077,23 @@ us:mi:county:lenawee,MI,2026-12-02T23:50:48-05:00,Lenawee County Michigan offici
 us:mn:census-county:27073,MN,2026-12-02T23:50:48-05:00,Lac qui Parle County Minnesota official election results auditor archive,observed_link_candidate
 us:mo:census-county:29009,MO,2026-12-02T23:50:48-05:00,Barry County Missouri official election results clerk vendor archive,observed_link_candidate
 us:ms:census-county:28067,MS,2026-12-02T23:50:48-05:00,Jones County Mississippi official election results circuit clerk archive,observed_link_candidate
+us:ak:priority-roster:central,AK,2026-12-03T00:32:10-05:00,Alaska Division of Elections official election results archive 2026 alternative | Alaska official 2026 results downloads ranked choice tabulation,observed_link_candidate
+us:dc:priority-roster:central,DC,2026-12-03T00:32:10-05:00,District of Columbia Board of Elections official results archive data 2026 | DC official 2026 election results audit report data downloads,completed_no_new_urls
+us:hi:census-county:15001,HI,2026-12-03T00:32:10-05:00,Hawaii County Hawaii official election results county archive 2026 | Hawaii official 2026 County of Hawaii result report archive,completed_no_new_urls
+us:nc:census-county:37013,NC,2026-12-03T00:32:10-05:00,Beaufort County North Carolina official election results board archive,observed_link_candidate
+us:nh:priority-roster:hollis,NH,2026-12-03T00:32:10-05:00,Hollis New Hampshire official election results town clerk archive 2026,observed_link_candidate
+us:nj:census-county:34035,NJ,2026-12-03T00:32:10-05:00,Somerset County New Jersey official election results clerk archive 2026,observed_link_candidate
+us:nm:census-county:35006,NM,2026-12-03T00:32:10-05:00,Cibola County New Mexico official election results county clerk archive 2026,observed_link_candidate
+us:nv:census-county:32001,NV,2026-12-03T00:32:10-05:00,Churchill County Nevada official election results clerk archive 2026 | Churchill County Nevada official 2026 results state county,completed_no_new_urls
+us:ny:census-county:36091,NY,2026-12-03T00:32:10-05:00,Saratoga County New York official election results board archive 2026 alternative,observed_link_candidate
+us:oh:county:cuyahoga,OH,2026-12-03T00:32:10-05:00,Cuyahoga County Ohio official election results board archive 2026,observed_link_candidate
+us:ok:census-county:40055,OK,2026-12-03T00:32:10-05:00,Greer County Oklahoma official election results election board archive 2026,observed_link_candidate
+us:az:census-county:04017,AZ,2026-12-03T00:32:10-05:00,Navajo County Arizona official election results archive dashboard 2026,observed_link_candidate
+us:ca:census-county:06065,CA,2026-12-03T00:32:10-05:00,Riverside County California official election results registrar archive 2026,observed_link_candidate
+us:co:census-county:08039,CO,2026-12-03T00:32:10-05:00,Elbert County Colorado official election results clerk archive 2026,observed_link_candidate
+us:ct:municipality:warren,CT,2026-12-03T00:32:10-05:00,Warren Connecticut official election results town clerk archive 2026,observed_link_candidate
+us:fl:census-county:12033,FL,2026-12-03T00:32:10-05:00,Escambia County Florida official election results supervisor archive 2026,observed_link_candidate
+us:ga:census-county:13307,GA,2026-12-03T00:32:10-05:00,Webster County Georgia official election results elections office archive 2026,observed_link_candidate
+us:ia:census-county:19093,IA,2026-12-03T00:32:10-05:00,Ida County Iowa official election results auditor archive 2026,observed_link_candidate
+us:la:census-county:22029,LA,2026-12-03T00:32:10-05:00,Concordia Parish Louisiana official election results clerk registrar archive 2026,observed_link_candidate
+us:ma:priority-roster:hudson,MA,2026-12-03T00:32:10-05:00,Hudson Massachusetts official election results town clerk archive 2026,observed_link_candidate
