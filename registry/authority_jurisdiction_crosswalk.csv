@@ -461,7 +461,7 @@ us:authority:me:municipal-clerk:millinocket-municipal-clerk,us:me:municipality:m
 us:authority:me:municipal-clerk:caribou-municipal-clerk,us:me:municipality:caribou,,,https://www.cariboumaine.org/government/departments/city-clerk/elections/,candidate
 us:authority:me:municipal-clerk:houlton-municipal-clerk,us:me:municipality:houlton,,,https://www.houlton-maine.com/departments/town-clerk/elections/,candidate
 us:authority:me:municipal-clerk:fort-kent-municipal-clerk,us:me:municipality:fort-kent,,,https://www.fortkent.org/town-clerk/pages/elections-voting,candidate
-us:authority:me:municipal-clerk:rumford-municipal-clerk,us:me:municipality:rumford,,,https://www.rumfordme.org/town-clerk/pages/elections-voting,candidate
+us:authority:me:municipal-clerk:rumford-municipal-clerk,us:me:municipality:rumford,,,https://rumfordme.org/election-results-november-3-2026/,verified
 us:authority:me:municipal-clerk:norway-municipal-clerk,us:me:municipality:norway,,,https://www.norwaymaine.com/town-clerk/pages/elections-voting,candidate
 us:authority:me:municipal-clerk:paris-municipal-clerk,us:me:municipality:paris,,,https://www.parismaine.org/town-clerk/pages/elections-voting,candidate
 us:authority:me:municipal-clerk:bethel-municipal-clerk,us:me:municipality:bethel,,,https://www.bethelmaine.org/town-clerk/pages/elections-voting,candidate
@@ -528,7 +528,7 @@ us:authority:me:municipal-clerk:holden-municipal-clerk,us:me:municipality:holden
 us:authority:me:municipal-clerk:orrington-municipal-clerk,us:me:municipality:orrington,,,https://www.orrington.gov/town-clerk/pages/elections,candidate
 us:authority:me:municipal-clerk:dedham-municipal-clerk,us:me:municipality:dedham,,,https://www.dedhamme.org/town-clerk/pages/elections,candidate
 us:authority:me:municipal-clerk:bucksport-municipal-clerk,us:me:municipality:bucksport,,,https://www.bucksportmaine.gov/town-clerk/pages/elections-voting,candidate
-us:authority:me:municipal-clerk:blue-hill-municipal-clerk,us:me:municipality:blue-hill,,,https://www.bluehillme.gov/town-clerk/pages/elections,candidate
+us:authority:me:municipal-clerk:blue-hill-municipal-clerk,us:me:municipality:blue-hill,,,https://bluehillme.gov/2026/11/general-election-results-11-3-2026/,verified
 us:authority:me:municipal-clerk:castine-municipal-clerk,us:me:municipality:castine,,,https://www.castine.me.us/town-clerk/pages/elections,candidate
 us:authority:me:municipal-clerk:deer-isle-municipal-clerk,us:me:municipality:deer-isle,,,https://www.townofdeerisle.org/town-clerk/pages/elections,candidate
 us:authority:me:municipal-clerk:stonington-municipal-clerk,us:me:municipality:stonington,,,https://www.stoningtonmaine.org/town-clerk/pages/elections,candidate
@@ -549,7 +549,7 @@ us:authority:me:municipal-clerk:jefferson-municipal-clerk,us:me:municipality:jef
 us:authority:me:municipal-clerk:whitefield-municipal-clerk,us:me:municipality:whitefield,,,https://www.whitefieldmaine.org/town-clerk/pages/elections,candidate
 us:authority:me:municipal-clerk:union-municipal-clerk,us:me:municipality:union,,,https://www.union.maine.gov/town-clerk/pages/elections,candidate
 us:authority:me:municipal-clerk:warren-municipal-clerk,us:me:municipality:warren,,,https://www.warrenmaine.org/town-clerk/pages/elections,candidate
-us:authority:me:municipal-clerk:rockport-municipal-clerk,us:me:municipality:rockport,,,https://www.rockportmaine.gov/town-clerk/pages/elections,candidate
+us:authority:me:municipal-clerk:rockport-municipal-clerk,us:me:municipality:rockport,,,https://rockportmaine.gov/elections,verified
 us:authority:me:municipal-clerk:north-haven-municipal-clerk,us:me:municipality:north-haven,,,https://www.northhavenmaine.org/town-clerk/pages/elections,candidate
 us:authority:me:municipal-clerk:vinalhaven-municipal-clerk,us:me:municipality:vinalhaven,,,https://www.vinalhaven.org/town-clerk/pages/elections,candidate
 us:authority:me:municipal-clerk:st-george-municipal-clerk,us:me:municipality:st-george,,,https://www.stgeorgemaine.com/town-clerk/pages/elections,candidate
@@ -729,7 +729,7 @@ us:authority:me:municipal-clerk:hebron-municipal-clerk,us:me:municipality:hebron
 us:authority:me:municipal-clerk:hiram-municipal-clerk,us:me:municipality:hiram,,,https://www.hirammaine.org/town-clerk/pages/elections,candidate
 us:authority:me:municipal-clerk:lovell-municipal-clerk,us:me:municipality:lovell,,,https://www.lovellmaine.org/town-clerk/pages/elections,candidate
 us:authority:me:municipal-clerk:mexico-municipal-clerk,us:me:municipality:mexico,,,https://www.mexicomaine.org/town-clerk/pages/elections,candidate
-us:authority:me:municipal-clerk:newry-municipal-clerk,us:me:municipality:newry,,,https://www.newrymaine.org/town-clerk/pages/elections,candidate
+us:authority:me:municipal-clerk:newry-municipal-clerk,us:me:municipality:newry,,,https://newrymaine.org/2026/,verified
 us:authority:me:municipal-clerk:otisfield-municipal-clerk,us:me:municipality:otisfield,,,https://www.otisfieldmaine.org/town-clerk/pages/elections,candidate
 us:authority:me:municipal-clerk:oxford-municipal-clerk,us:me:municipality:oxford,,,https://www.oxfordmaine.org/town-clerk/pages/elections,candidate
 us:authority:me:municipal-clerk:peru-municipal-clerk,us:me:municipality:peru,,,https://www.perumaine.org/town-clerk/pages/elections,candidate
