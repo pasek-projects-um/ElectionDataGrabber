@@ -1,0 +1,39 @@
+{
+  "artifact_sha256": "bf3146ff72e9ff6cd2706ea84650f1d28e9b1687d1c9046fa64adfaff161118d",
+  "artifact_size_bytes": 1593596,
+  "assessment": "verified_official_final_precinct_results",
+  "adapter_assessment": {
+    "accepted_for_ingest": false,
+    "blocker": "Embedded PDF text interleaves two report columns on some pages; a conservative trial produced 26 raw labels while the official summary reports 23 precincts and therefore was not promoted.",
+    "candidate_observations": 728,
+    "candidate_precinct_labels": 26,
+    "official_summary_precincts": 23,
+    "status": "requires_layout_aware_pdf_parser_and_total_reconciliation"
+  },
+  "election_date": "2026-11-03",
+  "extraction": {
+    "confidence": "medium",
+    "method": "pypdf_embedded_text",
+    "pages": 68,
+    "text_characters": 75480,
+    "warnings": []
+  },
+  "geography": "Buchanan County, Missouri",
+  "publisher": "Buchanan County Clerk and Election Authority",
+  "reporting_granularity": "precinct",
+  "result_status": "official",
+  "summary_artifact_sha256": "2b690d6297dddb7ec5e075a50a67515d4b0ea6af03d8f80bfa81b89ef42c26a4",
+  "summary_source_url": "https://www.co.buchanan.mo.us/media/Documents/Past-Election-Results-and-Ballots/2026%2C%20November%203rd%2C%20General%20Summary%20Report.pdf",
+  "source_url": "https://www.co.buchanan.mo.us/media/Documents/Past-Election-Results-and-Ballots/2026%2C%20November%203rd%2C%20Pct%20by%20Pct%20Report.pdf",
+  "verified_fields": [
+    "precinct_name",
+    "registered_voters",
+    "total_ballots",
+    "turnout",
+    "contest",
+    "choice",
+    "votes",
+    "undervotes",
+    "overvotes"
+  ]
+}
