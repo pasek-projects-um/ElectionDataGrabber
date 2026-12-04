@@ -1,0 +1,37 @@
+{
+  "artifact_sha256": "08b7de3b965e647e91e0eda9a6b8aaeb1e2ac16f138aef7457649cb5ba7e12d9",
+  "artifact_size_bytes": 91850,
+  "assessment": "verified_municipal_clerk_certified_precinct_results",
+  "adapter_assessment": {
+    "accepted_for_ingest": false,
+    "blocker": "The artifact has one reporting unit and no separate aggregate companion report, so an independent totals reconciliation is unavailable.",
+    "status": "text_extraction_verified_not_supported_ingest"
+  },
+  "election_date": "2026-11-03",
+  "extraction": {
+    "confidence": "high",
+    "method": "pdftotext_layout",
+    "pages": 1,
+    "warnings": []
+  },
+  "geography": "Porter, Maine",
+  "publisher": "Town of Porter",
+  "publication_page_url": "https://portermaine.org/",
+  "reporting_granularity": "precinct",
+  "reporting_units": [
+    {"name": "Porter -1 (1-1)", "type": "geographic_precinct"}
+  ],
+  "result_status": "certified",
+  "source_url": "https://img1.wsimg.com/blobby/go/76dfee07-09ed-467c-bf00-6ae5199ed748/Official%2011-3-2026%20Election%20Results.pdf",
+  "status_evidence": [
+    "The town publication page labels the item election results for November 3, 2026.",
+    "The return contains a Certified by the Municipal Clerk signature block dated November 3, 2026."
+  ],
+  "verified_fields": [
+    "reporting_unit_name",
+    "contest",
+    "choice",
+    "votes",
+    "blank_votes"
+  ]
+}

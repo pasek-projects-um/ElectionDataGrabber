@@ -1,0 +1,19 @@
+{
+  "artifact_sha256": "78f2fee92aeff36a4c31e02d62e5e401d87415a5baef8379c25898cd721b9349",
+  "artifact_size_bytes": 140168,
+  "assessment": "tested_official_publisher_unofficial_results_not_promoted",
+  "election_date": "2026-11-03",
+  "extraction": {
+    "confidence": "high",
+    "method": "pdftotext_layout",
+    "pages": 2,
+    "warnings": []
+  },
+  "geography": "Calais, Maine",
+  "promotion_blocker": "The city publication page explicitly calls the artifact unofficial, and the PDF contains no certification signature or certified status claim.",
+  "publisher": "City of Calais",
+  "publication_page_url": "https://www.calaismaine.org/news-and-notices/",
+  "reporting_granularity": "municipality",
+  "result_status": "unofficial",
+  "source_url": "https://storage.googleapis.com/juniper-media-library/63/2026/11/Unofficial%20Election%20Results-Calais-11-3-26.pdf"
+}
