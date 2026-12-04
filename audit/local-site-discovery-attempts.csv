@@ -6357,3 +6357,23 @@ us:ks:census-county:20095,KS,2026-12-03T20:23:15-05:00,Kingman County Kansas off
 us:ky:census-county:21061,KY,2026-12-03T20:23:15-05:00,Edmonson County Kentucky official election results county clerk archive alternatives 2026,completed_no_new_urls
 us:md:census-county:24041,MD,2026-12-03T20:23:15-05:00,Talbot County Maryland official election results current dashboard historical archive alternatives 2026,observed_link_candidate
 us:mn:census-county:27085,MN,2026-12-03T20:23:15-05:00,McLeod County Minnesota official election results county auditor archive 2026,observed_link_candidate
+us:ak:priority-roster:central,AK,2026-12-03T21:44:12-05:00,Alaska Division of Elections official current historical alternative results 2026,completed_no_new_urls
+us:mt:census-county:30005,MT,2026-12-03T21:44:12-05:00,Blaine County Montana official election results county clerk archive alternatives 2026,observed_link_candidate
+us:ne:census-county:31033,NE,2026-12-03T21:44:12-05:00,Cheyenne County Nebraska official election results county clerk archive alternatives 2026,observed_link_candidate
+us:sc:census-county:45027,SC,2026-12-03T21:44:12-05:00,Clarendon County South Carolina official election results current historical alternatives 2026,observed_link_candidate
+us:sd:census-county:46085,SD,2026-12-03T21:44:12-05:00,Lyman County South Dakota official election results county auditor archive alternatives 2026,observed_link_candidate
+us:vt:priority-roster:leicester,VT,2026-12-03T21:44:12-05:00,Leicester Vermont official election results town clerk archive alternatives 2026,observed_link_candidate
+us:wa:census-county:53055,WA,2026-12-03T21:44:12-05:00,San Juan County Washington official election results current historical alternatives 2026,completed_no_new_urls
+us:wi:ltsb2026:bayfield-keystone-c290dd5542e92fbf,WI,2026-12-03T21:44:12-05:00,Town of Keystone Bayfield County Wisconsin official election results clerk alternatives 2026,observed_link_candidate
+us:wv:census-county:54099,WV,2026-12-03T21:44:12-05:00,Wayne County West Virginia official election results county clerk archive alternatives 2026,observed_link_candidate
+us:wy:census-county:56025,WY,2026-12-03T21:44:12-05:00,Natrona County Wyoming official election results county clerk archive alternatives 2026,observed_link_candidate
+us:az:census-county:04003,AZ,2026-12-03T21:44:12-05:00,Cochise County Arizona official election results current historical alternatives 2026,observed_link_candidate
+us:ca:census-county:06079,CA,2026-12-03T21:44:12-05:00,San Luis Obispo County California official election results current archive alternatives 2026,observed_link_candidate
+us:co:census-county:08053,CO,2026-12-03T21:44:12-05:00,Hinsdale County Colorado official election results county clerk archive alternatives 2026,blocked_robots
+us:ct:municipality:westbrook,CT,2026-12-03T21:44:12-05:00,Westbrook Connecticut official election results town registrar historical alternatives 2026,observed_link_candidate
+us:fl:census-county:12047,FL,2026-12-03T21:44:12-05:00,Hamilton County Florida official election results supervisor archive precinct alternatives 2026,blocked_page_inspection
+us:ga:census-county:13321,GA,2026-12-03T21:44:12-05:00,Worth County Georgia official election results county office vendor dashboard alternatives 2026,observed_link_candidate
+us:ia:census-county:19107,IA,2026-12-03T21:44:12-05:00,Keokuk County Iowa official election results auditor archive alternatives 2026,observed_link_candidate
+us:la:census-county:22043,LA,2026-12-03T21:44:12-05:00,Grant Parish Louisiana official election results clerk portal archive alternatives 2026,observed_link_candidate
+us:ma:priority-roster:lanesborough,MA,2026-12-03T21:44:12-05:00,Lanesborough Massachusetts official election results town clerk archive alternatives 2026,observed_link_candidate
+us:me:municipality:hermon,ME,2026-12-03T21:44:12-05:00,Hermon Maine official election results town clerk archive alternatives 2026,observed_link_candidate
