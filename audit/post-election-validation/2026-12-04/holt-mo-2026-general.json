@@ -1,0 +1,62 @@
+{
+  "artifact_sha256": "293d6a7e260ce1e1bb51693e9711b6081ba77f7cd75d5576431be623fb98dca4",
+  "artifact_size_bytes": 802607,
+  "assessment": "verified_official_final_precinct_results",
+  "adapter_assessment": {
+    "accepted_for_ingest": false,
+    "blocker": "The 18-page PDF is image-only and OCR introduces substitutions; a reusable OCR/layout adapter has not been validated beyond this artifact.",
+    "status": "reconciled_reference_extraction_not_supported_ingest"
+  },
+  "election_date": "2026-11-03",
+  "extraction": {
+    "confidence": "medium",
+    "method": "tesseract_ocr_from_140_dpi_render",
+    "pages": 18,
+    "warnings": [
+      "OCR substitutions were observed; the reconciliation uses manually checked report values rather than unreviewed OCR output."
+    ]
+  },
+  "geography": "Holt County, Missouri",
+  "publisher": "Holt County Election Authority",
+  "reconciliation": {
+    "county_registered_voters": 3250,
+    "county_total_ballots": 1523,
+    "precinct_registered_voters_sum": 3250,
+    "precinct_total_ballots_sum": 1523,
+    "state_auditor_candidate_totals": {
+      "DUSTIN COFFELL (LIB)": {
+        "county": 38,
+        "reporting_units_sum": 38
+      },
+      "QUENTIN WILSON (DEM)": {
+        "county": 291,
+        "reporting_units_sum": 291
+      },
+      "SCOTT FITZPATRICK (REP)": {
+        "county": 1160,
+        "reporting_units_sum": 1160
+      }
+    }
+  },
+  "reporting_granularity": "precinct",
+  "reporting_units": [
+    {"name": "Craig", "type": "geographic_precinct"},
+    {"name": "Maitland", "type": "geographic_precinct"},
+    {"name": "Mound City", "type": "geographic_precinct"},
+    {"name": "Oregon", "type": "geographic_precinct"},
+    {"name": "Absentee", "type": "nongeographic_absentee"}
+  ],
+  "result_status": "official",
+  "source_url": "https://holtcountymo.gov/wp-content/uploads/2026/11/November-3-2026-Official-Results.pdf",
+  "verified_fields": [
+    "reporting_unit_name",
+    "registered_voters",
+    "total_ballots",
+    "turnout",
+    "contest",
+    "choice",
+    "votes",
+    "undervotes",
+    "overvotes"
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "artifact_sha256": "135633f141b93eb13ff13a85d2e353b2481e5dfb15716dd10a2dde866c822b24",
+  "artifact_size_bytes": 100654,
+  "assessment": "verified_official_final_county_summary",
+  "adapter_assessment": {
+    "accepted_for_ingest": false,
+    "blocker": "The three-page PDF is image-only and requires OCR; it contains countywide contest summaries but no precinct-level result rows.",
+    "status": "ocr_reference_only_no_supported_adapter"
+  },
+  "election_date": "2026-11-03",
+  "extraction": {
+    "confidence": "medium",
+    "method": "tesseract_ocr_from_180_dpi_render",
+    "pages": 3,
+    "warnings": [
+      "OCR substitutions were observed; numeric fields were checked against displayed totals before capability promotion."
+    ]
+  },
+  "geography": "Andrew County, Missouri",
+  "publisher": "Andrew County Clerk",
+  "reporting_granularity": "county",
+  "result_status": "official",
+  "source_url": "https://andrewcounty.org/wp-content/uploads/Official-Nov-3-Election-Results.pdf",
+  "verified_fields": [
+    "registered_voters",
+    "total_ballots",
+    "turnout",
+    "precincts_reporting",
+    "contest",
+    "choice",
+    "votes"
+  ],
+  "verified_totals": {
+    "precincts_reporting": 12,
+    "precincts_total": 12,
+    "registered_voters": 13306,
+    "total_ballots": 6736
+  }
+}
