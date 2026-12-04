@@ -17,6 +17,7 @@ These describe the system as it should behave now:
 - `snapshot_provenance.md` — immutable acquisition-to-normalization provenance.
 - `identity_aliases_vote_modes.md` — temporal identity aliases and governed vote-mode semantics.
 - `jurisdiction_coverage.md` — coverage dimensions and precinct/reporting-unit discovery.
+- `post-election-validation.md` — post-election coverage promotion, evidence, cadence, and provisional yield thresholds.
 - `integrity_assurance.md` and `model_target.md` — downstream analytical/assurance targets, not acquisition-coverage claims.
 - `pdf_extraction_strategy.md` — document extraction escalation policy.
 
