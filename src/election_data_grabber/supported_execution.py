@@ -1,18 +1,21 @@
 from __future__ import annotations
 
 import hashlib
-from datetime import datetime
-from typing import Callable
 import json
+from collections.abc import Callable
+from datetime import datetime
 
-from election_data_grabber.adapters.enhanced_voting import parse_enhanced_voting_html
-from election_data_grabber.adapters.clarity import discover_clarity_downloads, select_clarity_detail_artifact
+from election_data_grabber.adapters.clarity import (
+    discover_clarity_downloads,
+    select_clarity_detail_artifact,
+)
 from election_data_grabber.adapters.clarity_xml import parse_clarity_like_xml
+from election_data_grabber.adapters.enhanced_voting import parse_enhanced_voting_html
 from election_data_grabber.adapters.generic_csv import parse_generic_precinct_csv
-from election_data_grabber.adapters.generic_json import parse_generic_results_json
 from election_data_grabber.adapters.generic_excel import parse_generic_precinct_excel
+from election_data_grabber.adapters.generic_json import parse_generic_results_json
+from election_data_grabber.adapters.maine_final_excel import parse_maine_final_excel
 from election_data_grabber.execution_maturity import ExecutionStage, SourceExecutionEvidence
-
 
 PARSER_FUNCTIONS: dict[str, Callable] = {
     "election_data_grabber.adapters.enhanced_voting:parse_enhanced_voting_html": parse_enhanced_voting_html,
@@ -20,6 +23,7 @@ PARSER_FUNCTIONS: dict[str, Callable] = {
     "election_data_grabber.adapters.clarity_xml:parse_clarity_like_xml": parse_clarity_like_xml,
     "election_data_grabber.adapters.generic_json:parse_generic_results_json": parse_generic_results_json,
     "election_data_grabber.adapters.generic_excel:parse_generic_precinct_excel": parse_generic_precinct_excel,
+    "election_data_grabber.adapters.maine_final_excel:parse_maine_final_excel": parse_maine_final_excel,
 }
 
 
@@ -105,7 +109,7 @@ def execute_supported_body(
         "source_id": source_id,
         "fetched_at": fetched_at,
     }
-    if parser is parse_generic_precinct_excel:
+    if parser in {parse_generic_precinct_excel, parse_maine_final_excel}:
         kwargs["filename"] = manifest_row["result_url"]
     rows = parser(payload, **kwargs)
     if not rows:

@@ -5,4 +5,5 @@ civicplus,authority_discovery,election_data_grabber.adapters.civicplus,"County/m
 scytl,result_platform,election_data_grabber.state_expansion,"Reusable Scytl family classifier for state/local result surfaces; preserve local authority provenance before parser-specific normalization."
 electionware,report_family,election_data_grabber.adapters.ohio_tabulator_text,"Recurring Electionware/SOV reports normalize through conservative tabulator text semantics where artifact structure supports it."
 tabular_download,report_family,election_data_grabber.adapters.generic_csv,"Official CSV/XLS/XLSX result exports route to tabular normalization rather than locality-specific scrapers."
+maine_final_xlsx,report_family,election_data_grabber.adapters.maine_final_excel,"Maine Secretary of State FINAL XLSX workbooks normalize municipality results; district splits are preserved and STATE UOCAVA or slash-combined rows remain separate noncanonical reporting units."
 pdf,report_family,election_data_grabber.adapters.pdf_extract,"Static official result documents preserve immutable raw snapshots and route through embedded-text/image fallback before normalization."
