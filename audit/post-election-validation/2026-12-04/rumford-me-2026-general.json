@@ -1,0 +1,55 @@
+{
+  "artifact_sha256": "dec3766a32a9ebd122fa00cfc7e18d0b7788d9ed88c7949206177b3a72502993",
+  "artifact_size_bytes": 76159,
+  "assessment": "verified_signed_official_precinct_results",
+  "adapter_assessment": {
+    "accepted_for_ingest": false,
+    "blocker": "The handwritten image-only return requires manual digit adjudication; unattended OCR is not reliable enough for supported ingest.",
+    "status": "reconciled_reference_extraction_not_supported_ingest"
+  },
+  "election_date": "2026-11-03",
+  "extraction": {
+    "confidence": "medium",
+    "method": "tesseract_ocr_from_180_dpi_render_with_manual_image_check",
+    "pages": 2,
+    "warnings": [
+      "The source image, not OCR text, was used for the reconciled values."
+    ]
+  },
+  "geography": "Rumford, Maine",
+  "publisher": "Town of Rumford",
+  "publication_page_url": "https://rumfordme.org/election-results-november-3-2026/",
+  "reconciliation": {
+    "state_ballots_cast": 2246,
+    "complete_contests_checked": 9,
+    "contest_totals": {
+      "county_treasurer": 2246,
+      "district_attorney": 2246,
+      "governor": 2246,
+      "register_of_deeds": 2246,
+      "representative_to_congress": 2246,
+      "representative_to_the_legislature": 2246,
+      "sheriff": 2246,
+      "state_senator": 2246,
+      "united_states_senator": 2246
+    }
+  },
+  "reporting_granularity": "precinct",
+  "reporting_units": [
+    {"name": "Rumford - 1 (1-1)", "type": "geographic_precinct"}
+  ],
+  "result_status": "official_signed_return",
+  "source_url": "https://rumfordme.org/wp-content/uploads/2026/11/Elections-Results-11-3-2026.pdf",
+  "status_evidence": [
+    "The town publishes the artifact as Election Results - November 3, 2026.",
+    "The state return is signed by the warden and an election official; the artifact does not use the word certified."
+  ],
+  "verified_fields": [
+    "reporting_unit_name",
+    "total_ballots",
+    "contest",
+    "choice",
+    "votes",
+    "blank_votes"
+  ]
+}

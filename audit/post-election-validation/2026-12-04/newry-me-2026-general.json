@@ -1,0 +1,54 @@
+{
+  "artifact_sha256": "acc53665565fe45f1381a4b5aca30e14a4a0d5479a7d0348167041b3d4ee9af6",
+  "artifact_size_bytes": 48519,
+  "assessment": "verified_municipal_clerk_certified_precinct_results",
+  "adapter_assessment": {
+    "accepted_for_ingest": false,
+    "blocker": "The artifact is image-only and OCR is not reliable enough for unattended normalization despite exact manual reconciliation.",
+    "status": "reconciled_reference_extraction_not_supported_ingest"
+  },
+  "election_date": "2026-11-03",
+  "extraction": {
+    "confidence": "medium",
+    "method": "tesseract_ocr_from_180_dpi_render_with_manual_image_check",
+    "pages": 1,
+    "warnings": [
+      "The source image, not OCR text, was used for the reconciled values."
+    ]
+  },
+  "geography": "Newry, Maine",
+  "publisher": "Town of Newry",
+  "publication_page_url": "https://newrymaine.org/2026/",
+  "reconciliation": {
+    "ballots_inferred_from_each_complete_contest": 243,
+    "complete_contests_checked": 9,
+    "contest_totals": {
+      "county_treasurer": 243,
+      "district_attorney": 243,
+      "governor": 243,
+      "register_of_deeds": 243,
+      "representative_to_congress": 243,
+      "representative_to_the_legislature": 243,
+      "sheriff": 243,
+      "state_senator": 243,
+      "united_states_senator": 243
+    }
+  },
+  "reporting_granularity": "precinct",
+  "reporting_units": [
+    {"name": "Newry - 1 (1-1)", "type": "geographic_precinct"}
+  ],
+  "result_status": "certified",
+  "source_url": "https://newrymaine.org/wp-content/uploads/2026/11/Return-of-Votes-Cast-11-3-2026.pdf",
+  "status_evidence": [
+    "The town archive publishes the file as November 3, 2026 Election Results.",
+    "The return contains a Certified by the Municipal Clerk signature dated November 4, 2026."
+  ],
+  "verified_fields": [
+    "reporting_unit_name",
+    "contest",
+    "choice",
+    "votes",
+    "blank_votes"
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "artifact_sha256": "27dca354fcf6e33dc2bd5734ca40ae1922f71203101594b8e868a03b5735848e",
+  "artifact_size_bytes": 53480,
+  "assessment": "verified_town_published_final_municipal_aggregate",
+  "adapter_assessment": {
+    "accepted_for_ingest": false,
+    "blocker": "The table has embedded text but requires contest-specific normalization of write-in and over/under columns; no reusable adapter was validated in this round.",
+    "status": "reconciled_reference_extraction_not_supported_ingest"
+  },
+  "election_date": "2026-11-03",
+  "extraction": {
+    "confidence": "high",
+    "method": "pdftotext_layout_with_manual_table_check",
+    "pages": 1,
+    "warnings": []
+  },
+  "geography": "Rockport, Maine",
+  "publisher": "Town of Rockport",
+  "publication_page_url": "https://rockportmaine.gov/elections",
+  "reconciliation": {
+    "municipal_ballots_cast": 2314,
+    "state_ballots_cast": 2321,
+    "complete_state_contests_checked": 2,
+    "contest_totals": {
+      "governor": 2321,
+      "united_states_senator": 2321
+    }
+  },
+  "reporting_granularity": "municipality",
+  "reporting_units": [],
+  "result_status": "town_published_final",
+  "source_url": "https://rockportmaine.gov/vertical/sites/%7B6F0724F7-400D-4D0B-B299-FF5E21F5B92A%7D/uploads/November_3._2026_-Election_Results(1).pdf",
+  "status_evidence": [
+    "The town election archive publishes the artifact under November 3, 2026 as Election Results.",
+    "The artifact does not state certified and is not represented as precinct-level."
+  ],
+  "verified_fields": [
+    "total_ballots",
+    "contest",
+    "choice",
+    "votes",
+    "blank_votes",
+    "over_under_votes"
+  ]
+}
