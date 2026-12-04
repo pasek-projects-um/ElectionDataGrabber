@@ -1,0 +1,39 @@
+{
+  "artifact_sha256": "4c788a93cb26ccf1f5ef0f1244aefb59e2db96a244a1ac58e86ffa9c192f7fce",
+  "artifact_size_bytes": 244902,
+  "assessment": "verified_official_municipal_clerk_certified_precinct_results",
+  "adapter_assessment": {
+    "accepted_for_ingest": false,
+    "blocker": "The return is image-only and has one reporting unit without a separate aggregate companion report; OCR extraction was manually checked but is not independently reconciled.",
+    "status": "ocr_reference_extraction_not_supported_ingest"
+  },
+  "election_date": "2026-11-03",
+  "extraction": {
+    "confidence": "medium",
+    "method": "tesseract_ocr_from_180_dpi_render",
+    "pages": 1,
+    "warnings": [
+      "OCR substitutions were observed; the source image remains authoritative."
+    ]
+  },
+  "geography": "Gray, Maine",
+  "publisher": "Town of Gray",
+  "publication_page_url": "https://www.graymaine.org/1372/Election-Results-Documentation",
+  "reporting_granularity": "precinct",
+  "reporting_units": [
+    {"name": "Gray -1 (1-1)", "type": "geographic_precinct"}
+  ],
+  "result_status": "certified",
+  "source_url": "https://www.graymaine.org/DocumentCenter/View/1480",
+  "status_evidence": [
+    "The town results directory labels the artifact Official Election Results.",
+    "The return contains a Certified by the Municipal Clerk signature block."
+  ],
+  "verified_fields": [
+    "reporting_unit_name",
+    "contest",
+    "choice",
+    "votes",
+    "blank_votes"
+  ]
+}

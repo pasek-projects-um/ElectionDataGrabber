@@ -1,0 +1,40 @@
+{
+  "artifact_sha256": "4bb4292789c0c9645345aadb1a4e44a57368e59b4f5a7dd6fa052a0fdb545755",
+  "artifact_size_bytes": 820037,
+  "assessment": "verified_municipal_clerk_certified_precinct_results",
+  "adapter_assessment": {
+    "accepted_for_ingest": false,
+    "blocker": "The scanned Republican and Democratic returns represent one geographic reporting unit and have no separate aggregate companion report for independent reconciliation.",
+    "status": "ocr_reference_extraction_not_supported_ingest"
+  },
+  "election_date": "2026-06-09",
+  "extraction": {
+    "confidence": "medium",
+    "method": "pdftotext_embedded_ocr",
+    "pages": 3,
+    "warnings": [
+      "The embedded OCR contains substitutions; the source image remains authoritative."
+    ]
+  },
+  "geography": "Chelsea, Maine",
+  "publisher": "Town of Chelsea",
+  "publication_page_url": "https://chelseamaine.org/",
+  "reporting_granularity": "precinct",
+  "reporting_units": [
+    {"name": "Chelsea - 1 (1-1)", "type": "geographic_precinct"}
+  ],
+  "result_status": "certified",
+  "source_url": "https://chelseamaine.org/wp-content/uploads/2026/06/june9voteresults.pdf",
+  "status_evidence": [
+    "The town homepage links the artifact as June 9, 2026 Voting Results.",
+    "Both party returns contain Certified by the Municipal Clerk signature blocks."
+  ],
+  "verified_fields": [
+    "reporting_unit_name",
+    "party",
+    "contest",
+    "choice",
+    "votes",
+    "blank_votes"
+  ]
+}

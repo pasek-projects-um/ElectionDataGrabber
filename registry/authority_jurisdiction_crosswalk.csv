@@ -436,7 +436,7 @@ us:authority:me:municipal-clerk:cape-elizabeth-municipal-clerk,us:me:municipalit
 us:authority:me:municipal-clerk:yarmouth-municipal-clerk,us:me:municipality:yarmouth,,,https://www.yarmouth.me.us/173/Elections-Voting,candidate
 us:authority:me:municipal-clerk:freeport-municipal-clerk,us:me:municipality:freeport,,,https://www.freeportmaine.com/town-clerk/pages/elections-voting,candidate
 us:authority:me:municipal-clerk:cumberland-municipal-clerk,us:me:municipality:cumberland,,,https://www.cumberlandmaine.com/town-clerk/pages/elections-voting,candidate
-us:authority:me:municipal-clerk:gray-municipal-clerk,us:me:municipality:gray,,,https://www.graymaine.org/town-clerk/pages/elections-voting,candidate
+us:authority:me:municipal-clerk:gray-municipal-clerk,us:me:municipality:gray,,,https://www.graymaine.org/1372/Election-Results-Documentation,verified
 us:authority:me:municipal-clerk:new-gloucester-municipal-clerk,us:me:municipality:new-gloucester,,,https://www.newgloucester.com/town-clerk/pages/elections,candidate
 us:authority:me:municipal-clerk:bath-municipal-clerk,us:me:municipality:bath,,,https://www.cityofbathmaine.gov/250/Elections-Voting,candidate
 us:authority:me:municipal-clerk:topsham-municipal-clerk,us:me:municipality:topsham,,,https://www.topshammaine.com/town-clerk/pages/elections-voting,candidate
@@ -499,7 +499,7 @@ us:authority:me:municipal-clerk:china-municipal-clerk,us:me:municipality:china,,
 us:authority:me:municipal-clerk:vassalboro-municipal-clerk,us:me:municipality:vassalboro,,,https://www.vassalboro.net/town-clerk/pages/elections,candidate
 us:authority:me:municipal-clerk:readfield-municipal-clerk,us:me:municipality:readfield,,,https://www.readfieldmaine.org/town-clerk/pages/elections,candidate
 us:authority:me:municipal-clerk:wayne-municipal-clerk,us:me:municipality:wayne,,,https://www.waynemaine.org/town-clerk/pages/elections,candidate
-us:authority:me:municipal-clerk:chelsea-municipal-clerk,us:me:municipality:chelsea,,,https://www.chelseamaine.org/town-clerk/pages/elections,candidate
+us:authority:me:municipal-clerk:chelsea-municipal-clerk,us:me:municipality:chelsea,,,https://chelseamaine.org/,verified
 us:authority:me:municipal-clerk:farmingdale-municipal-clerk,us:me:municipality:farmingdale,,,https://www.farmingdalemaine.org/town-clerk/pages/elections,candidate
 us:authority:me:municipal-clerk:west-gardiner-municipal-clerk,us:me:municipality:west-gardiner,,,https://www.westgardinermaine.org/town-clerk/pages/elections,candidate
 us:authority:me:municipal-clerk:randolph-municipal-clerk,us:me:municipality:randolph,,,https://www.randolphmaine.org/town-clerk/pages/elections,candidate
@@ -733,7 +733,7 @@ us:authority:me:municipal-clerk:newry-municipal-clerk,us:me:municipality:newry,,
 us:authority:me:municipal-clerk:otisfield-municipal-clerk,us:me:municipality:otisfield,,,https://www.otisfieldmaine.org/town-clerk/pages/elections,candidate
 us:authority:me:municipal-clerk:oxford-municipal-clerk,us:me:municipality:oxford,,,https://www.oxfordmaine.org/town-clerk/pages/elections,candidate
 us:authority:me:municipal-clerk:peru-municipal-clerk,us:me:municipality:peru,,,https://www.perumaine.org/town-clerk/pages/elections,candidate
-us:authority:me:municipal-clerk:porter-municipal-clerk,us:me:municipality:porter,,,https://www.portermaine.org/town-clerk/pages/elections,candidate
+us:authority:me:municipal-clerk:porter-municipal-clerk,us:me:municipality:porter,,,https://portermaine.org/,verified
 us:authority:me:municipal-clerk:roxbury-municipal-clerk,us:me:municipality:roxbury,,,https://www.roxburymaine.org/town-clerk/pages/elections,candidate
 us:authority:me:municipal-clerk:stoneham-municipal-clerk,us:me:municipality:stoneham,,,https://www.stonehammaine.org/town-clerk/pages/elections,candidate
 us:authority:me:municipal-clerk:stow-municipal-clerk,us:me:municipality:stow,,,https://www.stowmaine.org/town-clerk/pages/elections,candidate
