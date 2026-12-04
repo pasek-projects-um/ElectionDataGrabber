@@ -6317,3 +6317,23 @@ us:in:census-county:18117,IN,2026-12-03T16:58:13-05:00,Orange County Indiana off
 us:ks:census-county:20093,KS,2026-12-03T16:58:13-05:00,Kearny County Kansas official election results county clerk archive 2026,completed_no_new_urls
 us:ky:census-county:21059,KY,2026-12-03T16:58:13-05:00,Daviess County Kentucky official election results local historical archive,observed_link_candidate
 us:md:census-county:24001,MD,2026-12-03T16:58:13-05:00,Allegany County Maryland official election results archive current reporting,observed_link_candidate
+us:me:municipality:hebron,ME,2026-12-03T19:18:56-05:00,Hebron Maine official election results town clerk municipal archive 2026,observed_link_candidate
+us:nc:census-county:37021,NC,2026-12-03T19:18:56-05:00,Buncombe County North Carolina official election results dashboard historical archive,observed_link_candidate
+us:nh:priority-roster:jackson,NH,2026-12-03T19:18:56-05:00,Jackson New Hampshire official election results town clerk archive 2026,observed_link_candidate
+us:nj:census-county:34003,NJ,2026-12-03T19:18:56-05:00,Bergen County New Jersey official election results county directory alternatives,observed_link_candidate
+us:nm:census-county:35013,NM,2026-12-03T19:18:56-05:00,Doña Ana County New Mexico official election results dashboard historical archive,observed_link_candidate
+us:nv:census-county:32009,NV,2026-12-03T19:18:56-05:00,Esmeralda County Nevada official election results county clerk directory archive,observed_link_candidate
+us:ny:census-county:36099,NY,2026-12-03T19:18:56-05:00,Seneca County New York official election results local board historical database,observed_link_candidate
+us:oh:county:erie,OH,2026-12-03T19:18:56-05:00,Erie County Ohio official election results live reporting feed archive,observed_link_candidate
+us:ok:census-county:40063,OK,2026-12-03T19:18:56-05:00,Hughes County Oklahoma official election results current dashboard historical archive,observed_link_candidate
+us:az:census-county:04027,AZ,2026-12-03T19:18:56-05:00,Yuma County Arizona official election results local dashboard historical archive alternatives,completed_no_new_urls
+us:ca:census-county:06077,CA,2026-12-03T19:18:56-05:00,San Joaquin County California official election results vendor dashboard archive alternatives,incomplete_source_inspection
+us:co:census-county:08051,CO,2026-12-03T19:18:56-05:00,Gunnison County Colorado official election results local archive statewide data alternatives,completed_no_new_urls
+us:ct:municipality:west-haven,CT,2026-12-03T19:18:56-05:00,West Haven Connecticut official election results registrar statewide electronic historical archive,observed_link_candidate
+us:fl:census-county:12045,FL,2026-12-03T19:18:56-05:00,Gulf County Florida official election results local archive statewide data alternatives,incomplete_source_inspection
+us:ga:census-county:13319,GA,2026-12-03T19:18:56-05:00,Wilkinson County Georgia official election results elections office archive alternatives,observed_link_candidate
+us:ia:census-county:19105,IA,2026-12-03T19:18:56-05:00,Jones County Iowa official election results current local past archive statewide statistics,observed_link_candidate
+us:la:census-county:22041,LA,2026-12-03T19:18:56-05:00,Franklin Parish Louisiana official election results clerk dashboard historical archive alternatives,completed_no_new_urls
+us:ma:priority-roster:lancaster,MA,2026-12-03T19:18:56-05:00,Lancaster Massachusetts official election results municipal archive certified statewide alternatives,observed_link_candidate
+us:mi:county:marquette,MI,2026-12-03T19:18:56-05:00,Marquette County Michigan official election results county directory current statewide archive,observed_link_candidate
+us:mo:census-county:29019,MO,2026-12-03T19:18:56-05:00,Boone County Missouri official election results archive current-year machine-readable alternatives,observed_link_candidate
