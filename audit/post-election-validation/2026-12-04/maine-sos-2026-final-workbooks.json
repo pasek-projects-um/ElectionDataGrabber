@@ -1,0 +1,72 @@
+{
+  "assessment": "verified_official_final_statewide_municipality_workbooks_with_supported_ingest",
+  "publisher": "Maine Department of the Secretary of State",
+  "publication_page_url": "https://www1.maine.gov/sos/elections-voting/election-results-data",
+  "election_date": "2026-11-03",
+  "result_status": "official_final",
+  "certified_claim": false,
+  "status_evidence": [
+    "The Secretary of State publishes the files under the November 3, 2026 election results section.",
+    "Each tested filename is labeled FINAL; neither the page nor the workbooks were interpreted as a certification claim."
+  ],
+  "reporting_granularity": "municipality",
+  "adapter": {
+    "parser": "election_data_grabber.adapters.maine_final_excel:parse_maine_final_excel",
+    "status": "replay_tested_supported_ingest",
+    "invariants": [
+      "Every parsed municipality or nongeographic contest group reconciles candidate, Others where present, and blank votes exactly to TBC.",
+      "STATE UOCAVA is retained as a source-native nongeographic reporting unit and is not assigned to a municipality.",
+      "Slash-combined source rows remain state-scoped combined reporting units pending an explicit crosswalk.",
+      "Municipalities split across legislative districts retain distinct district contests without duplicating the municipal ballot total."
+    ]
+  },
+  "artifacts": [
+    {
+      "contest": "Governor",
+      "source_url": "https://www1.maine.gov/sos/sites/maine.gov.sos/files/inline-files/Governor%20-%20FINAL.xlsx",
+      "sha256": "0fdf9afe68695154394f3cd9e10d8de758f396a3490eae715816b95412347a5d",
+      "size_bytes": 43557,
+      "normalized_observations": 2465,
+      "reconciled_contest_reporting_units": 493
+    },
+    {
+      "contest": "Representative to the Legislature",
+      "source_url": "https://www1.maine.gov/sos/sites/maine.gov.sos/files/inline-files/Representative%20to%20the%20Legislature%20-%20FINAL.xlsx",
+      "sha256": "9aa2892688e5d8a94e93f90d93619929ba57e2e431d4e5bcd960a2fbc02f8c57",
+      "size_bytes": 82833,
+      "normalized_observations": 2101,
+      "reconciled_contest_reporting_units": 731
+    },
+    {
+      "contest": "State Senator",
+      "source_url": "https://www1.maine.gov/sos/sites/maine.gov.sos/files/inline-files/State%20Senate%20-%20FINAL.xlsx",
+      "sha256": "845ed3b7b2826ee6c3262a3edc3e0cc967783c11df91ee6d4bdf90ef20f5c4b1",
+      "size_bytes": 49874,
+      "normalized_observations": 1649,
+      "reconciled_contest_reporting_units": 545
+    },
+    {
+      "contest": "United States Senator",
+      "source_url": "https://www1.maine.gov/sos/sites/maine.gov.sos/files/inline-files/US%20Senate%20-%20FINAL.xlsx",
+      "sha256": "d2bdced144e80007dd32ed19ac206469d367b2fbec19cb56cedba3467fe80101",
+      "size_bytes": 40957,
+      "normalized_observations": 1968,
+      "reconciled_contest_reporting_units": 492
+    }
+  ],
+  "independent_municipal_reconciliation": {
+    "Newry": 243,
+    "Blue Hill": 1886,
+    "Rumford": 2246,
+    "Porter": 751,
+    "Rockport": 2321,
+    "note": "Each value is the workbook TBC and matches the already retained town-published 2026 result evidence."
+  },
+  "new_first_verified_final_pilot": {
+    "Belmont": 542,
+    "Brooks": 541,
+    "Burnham": 601,
+    "Frankfort": 623,
+    "note": "Governor, U.S. Senate, and State Senate TBC agree for each municipality. Frankfort's two House district rows reconcile to 377 + 246 = 623."
+  }
+}
