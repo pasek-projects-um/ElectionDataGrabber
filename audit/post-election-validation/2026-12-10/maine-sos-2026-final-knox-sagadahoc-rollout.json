@@ -1,0 +1,27 @@
+{
+  "assessment": "verified_official_final_statewide_municipality_workbooks_alias_and_split_district_reconciliation",
+  "publisher": "Maine Department of the Secretary of State",
+  "publication_page_url": "https://www1.maine.gov/sos/elections-voting/election-results-data",
+  "election_date": "2026-11-03",
+  "result_status": "official_final",
+  "certified_claim": false,
+  "reporting_granularity": "municipality",
+  "adapter": "election_data_grabber.adapters.maine_final_excel:parse_maine_final_excel",
+  "adapter_status": "publisher_alias_normalization_added_and_replay_tested",
+  "artifacts": [
+    {"contest": "Governor", "sha256": "0fdf9afe68695154394f3cd9e10d8de758f396a3490eae715816b95412347a5d"},
+    {"contest": "United States Senator", "sha256": "d2bdced144e80007dd32ed19ac206469d367b2fbec19cb56cedba3467fe80101"},
+    {"contest": "State Senator", "sha256": "845ed3b7b2826ee6c3262a3edc3e0cc967783c11df91ee6d4bdf90ef20f5c4b1"},
+    {"contest": "Representative to the Legislature", "sha256": "9aa2892688e5d8a94e93f90d93619929ba57e2e431d4e5bcd960a2fbc02f8c57"}
+  ],
+  "municipalities": {
+    "Matinicus Isle": {"county": "Knox", "source_label": "Matinicus Isle Plt", "ballots_cast": 50, "state_senate_district": 12, "house_district": 42},
+    "South Thomaston": {"county": "Knox", "ballots_cast": 945, "state_senate_district": 12, "house_district": 43},
+    "Bowdoin": {"county": "Sagadahoc", "ballots_cast": 1715, "state_senate_district": 24, "house_districts": [{"district": 52, "ballots_cast": 555}, {"district": 98, "ballots_cast": 1160}]},
+    "Bowdoinham": {"county": "Sagadahoc", "ballots_cast": 1918, "state_senate_district": 24, "house_district": 52}
+  },
+  "reconciliation": "Governor, U.S. Senate, and State Senate choices plus blanks equal the municipality TBC for every unit. House does the same for Matinicus Isle, South Thomaston, and Bowdoinham. Bowdoin's two House district groups each reconcile to their own TBC and sum to the 1715-ballot municipality total.",
+  "alias_evidence": "The canonical registry and municipal election authority use Matinicus Isle; the statewide workbooks use Matinicus Isle Plt. A targeted adapter alias maps the publisher label to us:me:municipality:matinicus-isle while retaining the source display name.",
+  "geography_note": "All tested rows are geographic municipality or plantation-authority rows. Bowdoin's House district groups are retained separately; no STATE UOCAVA, slash-combined, or synthetic row is silently attributed.",
+  "claim_limits": "FINAL is preserved as the publisher's status label. The workbooks do not support precinct-level or certified-result claims."
+}
