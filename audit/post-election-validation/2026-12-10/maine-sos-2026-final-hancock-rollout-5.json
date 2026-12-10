@@ -1,0 +1,27 @@
+{
+  "assessment": "verified_official_final_statewide_municipality_workbooks_alias_normalization",
+  "publisher": "Maine Department of the Secretary of State",
+  "publication_page_url": "https://www1.maine.gov/sos/elections-voting/election-results-data",
+  "election_date": "2026-11-03",
+  "result_status": "official_final",
+  "certified_claim": false,
+  "reporting_granularity": "municipality",
+  "adapter": "election_data_grabber.adapters.maine_final_excel:parse_maine_final_excel",
+  "adapter_status": "publisher_alias_normalization_added_and_replay_tested",
+  "artifacts": [
+    {"contest": "Governor", "sha256": "0fdf9afe68695154394f3cd9e10d8de758f396a3490eae715816b95412347a5d"},
+    {"contest": "United States Senator", "sha256": "d2bdced144e80007dd32ed19ac206469d367b2fbec19cb56cedba3467fe80101"},
+    {"contest": "State Senator", "sha256": "845ed3b7b2826ee6c3262a3edc3e0cc967783c11df91ee6d4bdf90ef20f5c4b1"},
+    {"contest": "Representative to the Legislature", "sha256": "9aa2892688e5d8a94e93f90d93619929ba57e2e431d4e5bcd960a2fbc02f8c57"}
+  ],
+  "municipalities": {
+    "Sedgwick": {"ballots_cast": 752, "state_senate_district": 7, "house_district": 16},
+    "Sorrento": {"ballots_cast": 181, "state_senate_district": 6, "house_district": 12},
+    "Surry": {"ballots_cast": 1062, "state_senate_district": 7, "house_district": 16},
+    "Swan's Island": {"source_label": "Swans Island", "ballots_cast": 234, "state_senate_district": 7, "house_district": 15}
+  },
+  "reconciliation": "For every municipality, Governor, U.S. Senate, State Senate, and House choices plus blanks equal the workbook TBC. The TBC is identical across all four contests.",
+  "alias_evidence": "The canonical registry and municipal election authority use Swan's Island; the statewide workbooks use Swans Island. A targeted adapter alias maps the publisher label to us:me:municipality:swan-s-island while retaining Swans Island as the reporting-unit display name.",
+  "geography_note": "All tested rows are ordinary geographic municipality rows. No STATE UOCAVA, slash-combined, or other nongeographic row was attributed to these municipalities.",
+  "claim_limits": "FINAL is preserved as the publisher's status label. The workbooks do not support precinct-level or certified-result claims."
+}
