@@ -64,6 +64,22 @@ def test_statewide_final_workbook_resolves_known_municipality_alias():
     assert sum(row.votes for row in rows) == 234
 
 
+def test_statewide_final_workbook_resolves_plantation_label_alias():
+    body = _xlsx([
+        ["CTY", "Municipality", "Candidate A", "Candidate B", "BLANK", "TBC"],
+        [None, None, "A", "B", None, None],
+        [None, None, "Independent", "Democratic", None, None],
+        ["KNO", "Matinicus Isle Plt", 20, 27, 3, 50],
+    ])
+    rows = parse_maine_final_excel(
+        body, filename="Governor - FINAL.xlsx", election_id="2026-general",
+        jurisdiction_id="us:me:statewide", source_id="me-final", fetched_at=NOW,
+    )
+    assert {row.reporting_unit_name for row in rows} == {"Matinicus Isle Plt"}
+    assert {row.jurisdiction_id for row in rows} == {"us:me:municipality:matinicus-isle"}
+    assert sum(row.votes for row in rows) == 50
+
+
 def test_district_workbook_preserves_split_municipality_and_combined_rows():
     body = _xlsx([
         ["DIST", "CTY", "Municipality", "Alpha", "Beta", "BLANK", "TBC"],
