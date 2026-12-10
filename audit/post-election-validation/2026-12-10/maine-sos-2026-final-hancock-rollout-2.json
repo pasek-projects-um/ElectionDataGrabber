@@ -1,0 +1,31 @@
+{
+  "assessment": "three_verified_official_final_municipalities_one_unresolved_combined_geography",
+  "publisher": "Maine Department of the Secretary of State",
+  "publication_page_url": "https://www1.maine.gov/sos/elections-voting/election-results-data",
+  "election_date": "2026-11-03",
+  "result_status": "official_final",
+  "certified_claim": false,
+  "reporting_granularity": "municipality_with_retained_combined_rows",
+  "adapter": "election_data_grabber.adapters.maine_final_excel:parse_maine_final_excel",
+  "adapter_status": "existing_replay_tested_supported_ingest",
+  "artifacts": [
+    {"contest": "Governor", "sha256": "0fdf9afe68695154394f3cd9e10d8de758f396a3490eae715816b95412347a5d"},
+    {"contest": "United States Senator", "sha256": "d2bdced144e80007dd32ed19ac206469d367b2fbec19cb56cedba3467fe80101"},
+    {"contest": "State Senator", "sha256": "845ed3b7b2826ee6c3262a3edc3e0cc967783c11df91ee6d4bdf90ef20f5c4b1"},
+    {"contest": "Representative to the Legislature", "sha256": "9aa2892688e5d8a94e93f90d93619929ba57e2e431d4e5bcd960a2fbc02f8c57"}
+  ],
+  "verified_municipalities": {
+    "Cranberry Isles": {"ballots_cast": 125, "state_senate_district": 7, "house_district": 14},
+    "Eastbrook": {"ballots_cast": 242, "state_senate_district": 6, "house_district": 18},
+    "Frenchboro": {"ballots_cast": 23, "state_senate_district": 7, "house_district": 15}
+  },
+  "not_promoted": {
+    "Franklin": {
+      "reason": "Three statewide workbooks publish Franklin/T10 SD/T9 SD as a combined reporting unit with TBC 829; only the House workbook isolates Franklin at TBC 823.",
+      "retained_geography": "state-scoped combined-reporting-unit",
+      "required_followup": "Obtain an explicit component crosswalk or an independently published Franklin-only final artifact before promotion."
+    }
+  },
+  "geography_note": "The adapter correctly leaves slash-combined rows state-scoped. No combined or nongeographic votes were attributed to a canonical municipality.",
+  "claim_limits": "FINAL is preserved as the publisher's status label. The workbooks do not support precinct-level or certified-result claims."
+}
