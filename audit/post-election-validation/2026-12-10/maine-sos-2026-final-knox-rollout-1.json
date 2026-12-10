@@ -1,0 +1,26 @@
+{
+  "assessment": "verified_official_final_statewide_municipality_workbooks_existing_adapter_replay",
+  "publisher": "Maine Department of the Secretary of State",
+  "publication_page_url": "https://www1.maine.gov/sos/elections-voting/election-results-data",
+  "election_date": "2026-11-03",
+  "result_status": "official_final",
+  "certified_claim": false,
+  "reporting_granularity": "municipality",
+  "adapter": "election_data_grabber.adapters.maine_final_excel:parse_maine_final_excel",
+  "adapter_status": "existing_replay_tested_supported_ingest",
+  "artifacts": [
+    {"contest": "Governor", "sha256": "0fdf9afe68695154394f3cd9e10d8de758f396a3490eae715816b95412347a5d"},
+    {"contest": "United States Senator", "sha256": "d2bdced144e80007dd32ed19ac206469d367b2fbec19cb56cedba3467fe80101"},
+    {"contest": "State Senator", "sha256": "845ed3b7b2826ee6c3262a3edc3e0cc967783c11df91ee6d4bdf90ef20f5c4b1"},
+    {"contest": "Representative to the Legislature", "sha256": "9aa2892688e5d8a94e93f90d93619929ba57e2e431d4e5bcd960a2fbc02f8c57"}
+  ],
+  "municipalities": {
+    "Appleton": {"ballots_cast": 874, "state_senate_district": 12, "house_district": 40},
+    "Cushing": {"ballots_cast": 909, "state_senate_district": 12, "house_district": 43},
+    "Hope": {"ballots_cast": 1052, "state_senate_district": 12, "house_district": 44},
+    "Isle au Haut": {"source_label": "Isle Au Haut", "ballots_cast": 51, "state_senate_district": 7, "house_district": 15}
+  },
+  "reconciliation": "For every municipality, Governor, U.S. Senate, State Senate, and House choices plus blanks equal the workbook TBC. The TBC is identical across all four contests.",
+  "geography_note": "All tested rows map directly to canonical Knox County municipality IDs. Isle Au Haut differs from the registry only in capitalization and produces the same slug; no special alias, STATE UOCAVA, slash-combined, or other nongeographic row is involved.",
+  "claim_limits": "FINAL is preserved as the publisher's status label. The workbooks do not support precinct-level or certified-result claims."
+}
