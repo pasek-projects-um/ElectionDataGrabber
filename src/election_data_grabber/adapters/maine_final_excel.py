@@ -17,6 +17,13 @@ CONTESTS = {
     "representative to the legislature - final.xlsx": "Representative to the Legislature",
 }
 
+# The statewide workbook omits the apostrophe used by the canonical locality
+# registry and the municipality's own election site. Keep source display labels
+# intact while resolving this known publisher alias to the canonical ID.
+MUNICIPALITY_ID_ALIASES = {
+    "Swans Island": "swan-s-island",
+}
+
 
 def _slug(value: str) -> str:
     ascii_value = unicodedata.normalize("NFKD", value).encode("ascii", "ignore").decode()
@@ -59,7 +66,8 @@ def _observation(
         jurisdiction_id = "us:me:statewide"
         unit_kind = "combined-reporting-unit"
     else:
-        jurisdiction_id = f"us:me:municipality:{_slug(municipality)}"
+        municipality_id = MUNICIPALITY_ID_ALIASES.get(municipality, _slug(municipality))
+        jurisdiction_id = f"us:me:municipality:{municipality_id}"
         unit_kind = "municipality"
     unit_key = _slug(municipality)
     return ResultObservation(

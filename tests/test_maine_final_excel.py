@@ -48,6 +48,22 @@ def test_statewide_final_workbook_maps_municipalities_and_separates_uocava():
     assert all("synthetic-reporting-unit" in row.reporting_unit_id for row in uocava)
 
 
+def test_statewide_final_workbook_resolves_known_municipality_alias():
+    body = _xlsx([
+        ["CTY", "Municipality", "Candidate A", "Candidate B", "BLANK", "TBC"],
+        [None, None, "A", "B", None, None],
+        [None, None, "Independent", "Democratic", None, None],
+        ["HAN", "Swans Island", 100, 125, 9, 234],
+    ])
+    rows = parse_maine_final_excel(
+        body, filename="Governor - FINAL.xlsx", election_id="2026-general",
+        jurisdiction_id="us:me:statewide", source_id="me-final", fetched_at=NOW,
+    )
+    assert {row.reporting_unit_name for row in rows} == {"Swans Island"}
+    assert {row.jurisdiction_id for row in rows} == {"us:me:municipality:swan-s-island"}
+    assert sum(row.votes for row in rows) == 234
+
+
 def test_district_workbook_preserves_split_municipality_and_combined_rows():
     body = _xlsx([
         ["DIST", "CTY", "Municipality", "Alpha", "Beta", "BLANK", "TBC"],
