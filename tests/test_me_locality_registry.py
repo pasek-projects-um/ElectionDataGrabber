@@ -26,8 +26,8 @@ def test_maine_canonical_rollout_and_denominator_boundary():
     assert len({r.jurisdiction_id for r in me})==350
     assert {r.jurisdiction_level for r in me}=={"municipality"}
     assert all("wards/precincts/reporting units are excluded" in r.notes for r in me)
-    assert sum(r.coverage_status.value=="final_only" for r in me)==209
-    assert sum(r.coverage_status.value=="enumerated_unresolved" for r in me)==141
+    assert sum(r.coverage_status.value=="final_only" for r in me)==213
+    assert sum(r.coverage_status.value=="enumerated_unresolved" for r in me)==137
     assert not any(r.election_night_capable for r in me)
     den=read_denominators(Path("registry/us_primary_election_locality_denominators.csv"))
     derived=derive_tracker(rows,den); by={r["state"]:r for r in derived}
