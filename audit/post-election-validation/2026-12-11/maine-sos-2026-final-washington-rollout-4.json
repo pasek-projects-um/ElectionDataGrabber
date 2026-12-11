@@ -1,0 +1,35 @@
+{
+  "assessment": "verified_official_final_statewide_municipality_workbooks_with_mixed_geography_holdback",
+  "publisher": "Maine Department of the Secretary of State",
+  "publication_page_url": "https://www1.maine.gov/sos/elections-voting/election-results-data",
+  "election_date": "2026-11-03",
+  "result_status": "official_final",
+  "certified_claim": false,
+  "reporting_granularity": "municipality",
+  "adapter": "election_data_grabber.adapters.maine_final_excel:parse_maine_final_excel",
+  "adapter_status": "existing_adapter_replay_tested",
+  "artifacts": [
+    {"contest": "Governor", "sha256": "0fdf9afe68695154394f3cd9e10d8de758f396a3490eae715816b95412347a5d"},
+    {"contest": "United States Senator", "sha256": "d2bdced144e80007dd32ed19ac206469d367b2fbec19cb56cedba3467fe80101"},
+    {"contest": "State Senator", "sha256": "845ed3b7b2826ee6c3262a3edc3e0cc967783c11df91ee6d4bdf90ef20f5c4b1"},
+    {"contest": "Representative to the Legislature", "sha256": "9aa2892688e5d8a94e93f90d93619929ba57e2e431d4e5bcd960a2fbc02f8c57"}
+  ],
+  "municipalities": {
+    "Danforth": {"county": "Washington", "ballots_cast": 335, "state_senate_district": 6, "house_district": 8},
+    "East Machias": {"county": "Washington", "ballots_cast": 733, "state_senate_district": 6, "house_district": 10},
+    "Eastport": {"county": "Washington", "ballots_cast": 758, "state_senate_district": 6, "house_district": 9},
+    "Jonesboro": {"county": "Washington", "ballots_cast": 299, "state_senate_district": 6, "house_district": 11}
+  },
+  "held_back": {
+    "Harrington": {
+      "statewide_source_label": "Harrington/Twp",
+      "statewide_ballots_cast": 453,
+      "house_source_label": "Harrington",
+      "house_ballots_cast": 452,
+      "reason": "The statewide workbooks combine Harrington with an unspecified township while the House workbook publishes a municipality-only row with a different total. Municipality-only coverage cannot be inferred across contests."
+    }
+  },
+  "reconciliation": "For every promoted unit, Governor, U.S. Senate, State Senate, and House choices plus blanks equal the workbook TBC. The TBC is identical across all four contests. Danforth's House row has no separate blank column because its two candidate totals already equal TBC 335.",
+  "geography_note": "All promoted rows map directly to canonical municipality IDs. Harrington/Twp remains state-scoped pending township identification and cross-workbook reconciliation. No combined group, STATE UOCAVA, split district, or other nongeographic row was attributed to a municipality.",
+  "claim_limits": "FINAL is preserved as the publisher's status label. The workbooks do not support precinct-level or certified-result claims."
+}
