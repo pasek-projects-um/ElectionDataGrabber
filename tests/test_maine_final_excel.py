@@ -80,6 +80,24 @@ def test_statewide_final_workbook_resolves_plantation_label_alias():
     assert sum(row.votes for row in rows) == 50
 
 
+def test_statewide_final_workbook_resolves_plantation_abbreviation_alias():
+    body = _xlsx([
+        ["CTY", "Municipality", "Candidate A", "Candidate B", "BLANK", "TBC"],
+        [None, None, "A", "B", None, None],
+        [None, None, "Independent", "Democratic", None, None],
+        ["PIS", "Lake View Plt", 57, 73, 7, 137],
+    ])
+    rows = parse_maine_final_excel(
+        body, filename="Governor - FINAL.xlsx", election_id="2026-general",
+        jurisdiction_id="us:me:statewide", source_id="me-final", fetched_at=NOW,
+    )
+    assert {row.reporting_unit_name for row in rows} == {"Lake View Plt"}
+    assert {row.jurisdiction_id for row in rows} == {
+        "us:me:municipality:lake-view-plantation"
+    }
+    assert sum(row.votes for row in rows) == 137
+
+
 def test_district_workbook_preserves_split_municipality_and_combined_rows():
     body = _xlsx([
         ["DIST", "CTY", "Municipality", "Alpha", "Beta", "BLANK", "TBC"],
