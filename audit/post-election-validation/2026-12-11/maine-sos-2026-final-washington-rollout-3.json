@@ -1,0 +1,30 @@
+{
+  "assessment": "verified_official_final_statewide_municipality_workbooks_with_combined_group_exclusions",
+  "publisher": "Maine Department of the Secretary of State",
+  "publication_page_url": "https://www1.maine.gov/sos/elections-voting/election-results-data",
+  "election_date": "2026-11-03",
+  "result_status": "official_final",
+  "certified_claim": false,
+  "reporting_granularity": "municipality",
+  "adapter": "election_data_grabber.adapters.maine_final_excel:parse_maine_final_excel",
+  "adapter_status": "existing_adapter_replay_tested",
+  "artifacts": [
+    {"contest": "Governor", "sha256": "0fdf9afe68695154394f3cd9e10d8de758f396a3490eae715816b95412347a5d"},
+    {"contest": "United States Senator", "sha256": "d2bdced144e80007dd32ed19ac206469d367b2fbec19cb56cedba3467fe80101"},
+    {"contest": "State Senator", "sha256": "845ed3b7b2826ee6c3262a3edc3e0cc967783c11df91ee6d4bdf90ef20f5c4b1"},
+    {"contest": "Representative to the Legislature", "sha256": "9aa2892688e5d8a94e93f90d93619929ba57e2e431d4e5bcd960a2fbc02f8c57"}
+  ],
+  "municipalities": {
+    "Addison": {"county": "Washington", "ballots_cast": 609, "state_senate_district": 6, "house_district": 11},
+    "Calais": {"county": "Washington", "ballots_cast": 1205, "state_senate_district": 6, "house_district": 9},
+    "Columbia": {"county": "Washington", "ballots_cast": 210, "state_senate_district": 6, "house_district": 11},
+    "Cutler": {"county": "Washington", "ballots_cast": 281, "state_senate_district": 6, "house_district": 10}
+  },
+  "excluded_combined_groups": {
+    "Cherryfield/T10 SD": "The publisher combines the municipality and township in all four workbooks; the 573-ballot group cannot establish Cherryfield-only coverage.",
+    "Columbia Falls/Centerville Twp": "The publisher combines the municipality and township in all four workbooks; the 301-ballot group cannot establish Columbia Falls-only coverage. The House workbook misspells Centerville as Centervile without changing the combined-group limitation."
+  },
+  "reconciliation": "For every promoted unit, Governor, U.S. Senate, State Senate, and House choices plus blanks equal the workbook TBC. The TBC is identical across all four contests.",
+  "geography_note": "All promoted rows map directly to canonical municipality IDs. The two combined municipality/township groups remain state-scoped. No combined group, STATE UOCAVA, split district, or other nongeographic row was attributed to a municipality.",
+  "claim_limits": "FINAL is preserved as the publisher's status label. The workbooks do not support precinct-level or certified-result claims."
+}
