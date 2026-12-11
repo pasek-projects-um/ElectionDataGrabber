@@ -1,0 +1,29 @@
+{
+  "assessment": "verified_official_final_statewide_municipality_workbooks_with_combined_group_exclusion",
+  "publisher": "Maine Department of the Secretary of State",
+  "publication_page_url": "https://www1.maine.gov/sos/elections-voting/election-results-data",
+  "election_date": "2026-11-03",
+  "result_status": "official_final",
+  "certified_claim": false,
+  "reporting_granularity": "municipality",
+  "adapter": "election_data_grabber.adapters.maine_final_excel:parse_maine_final_excel",
+  "adapter_status": "existing_adapter_replay_tested",
+  "artifacts": [
+    {"contest": "Governor", "sha256": "0fdf9afe68695154394f3cd9e10d8de758f396a3490eae715816b95412347a5d"},
+    {"contest": "United States Senator", "sha256": "d2bdced144e80007dd32ed19ac206469d367b2fbec19cb56cedba3467fe80101"},
+    {"contest": "State Senator", "sha256": "845ed3b7b2826ee6c3262a3edc3e0cc967783c11df91ee6d4bdf90ef20f5c4b1"},
+    {"contest": "Representative to the Legislature", "sha256": "9aa2892688e5d8a94e93f90d93619929ba57e2e431d4e5bcd960a2fbc02f8c57"}
+  ],
+  "municipalities": {
+    "Mapleton": {"county": "Aroostook", "ballots_cast": 987, "state_senate_district": 1, "house_district": 6},
+    "Mars Hill": {"county": "Aroostook", "ballots_cast": 598, "state_senate_district": 2, "house_district": 6},
+    "Merrill": {"county": "Aroostook", "ballots_cast": 140, "state_senate_district": 2, "house_district": 6},
+    "Monticello": {"county": "Aroostook", "ballots_cast": 322, "state_senate_district": 2, "house_district": 6}
+  },
+  "excluded_combined_groups": {
+    "Masardis/Oxbow North Twp": "Governor and U.S. Senate combine Masardis with Oxbow North Township at 146 ballots. State Senate and House publish Masardis alone at 98, so municipality-only coverage cannot be inferred across contests."
+  },
+  "reconciliation": "For every promoted unit, Governor, U.S. Senate, State Senate, and House choices plus blanks equal the workbook TBC. The TBC is identical across all four contests.",
+  "geography_note": "All promoted rows map directly to canonical municipality IDs. Masardis/Oxbow North Twp remains a state-scoped combined reporting unit. No combined group, STATE UOCAVA, split district, or other nongeographic row was attributed to a municipality.",
+  "claim_limits": "FINAL is preserved as the publisher's status label. The workbooks do not support precinct-level or certified-result claims."
+}
