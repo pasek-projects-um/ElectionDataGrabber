@@ -21,6 +21,7 @@ CONTESTS = {
 # registry and the municipality's own election site. Keep source display labels
 # intact while resolving this known publisher alias to the canonical ID.
 MUNICIPALITY_ID_ALIASES = {
+    "Lake View Plt": "lake-view-plantation",
     "Matinicus Isle Plt": "matinicus-isle",
     "Swans Island": "swan-s-island",
 }
