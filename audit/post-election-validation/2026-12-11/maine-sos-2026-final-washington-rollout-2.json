@@ -1,0 +1,31 @@
+{
+  "assessment": "verified_official_final_statewide_municipality_workbooks_with_publisher_alias",
+  "publisher": "Maine Department of the Secretary of State",
+  "publication_page_url": "https://www1.maine.gov/sos/elections-voting/election-results-data",
+  "election_date": "2026-11-03",
+  "result_status": "official_final",
+  "certified_claim": false,
+  "reporting_granularity": "municipality",
+  "adapter": "election_data_grabber.adapters.maine_final_excel:parse_maine_final_excel",
+  "adapter_status": "publisher_alias_normalization_added_and_replay_tested",
+  "artifacts": [
+    {"contest": "Governor", "sha256": "0fdf9afe68695154394f3cd9e10d8de758f396a3490eae715816b95412347a5d"},
+    {"contest": "United States Senator", "sha256": "d2bdced144e80007dd32ed19ac206469d367b2fbec19cb56cedba3467fe80101"},
+    {"contest": "State Senator", "sha256": "845ed3b7b2826ee6c3262a3edc3e0cc967783c11df91ee6d4bdf90ef20f5c4b1"},
+    {"contest": "Representative to the Legislature", "sha256": "9aa2892688e5d8a94e93f90d93619929ba57e2e431d4e5bcd960a2fbc02f8c57"}
+  ],
+  "municipalities": {
+    "Baileyville": {"county": "Washington", "ballots_cast": 532, "state_senate_district": 6, "house_district": 9},
+    "Baring Plantation": {"county": "Washington", "source_label": "Baring Plt", "ballots_cast": 118, "state_senate_district": 6, "house_district": 9},
+    "Beals": {"county": "Washington", "ballots_cast": 249, "state_senate_district": 6, "house_district": 11},
+    "Beddington": {"county": "Washington", "ballots_cast": 64, "state_senate_district": 6, "house_district": 18}
+  },
+  "alias_evidence": "The canonical registry and plantation website use Baring Plantation; the official Maine clerk directory and election workbooks use Baring Plt for the same office and address. A targeted adapter alias preserves the source display label and maps it to us:me:municipality:baring-plantation.",
+  "alias_evidence_urls": [
+    "https://www.maine.gov/sos/elections-voting/find-a-municipal-clerk-or-registrar?title=Baring+Plt",
+    "https://baringplantation.gov/"
+  ],
+  "reconciliation": "For every promoted unit, Governor, U.S. Senate, State Senate, and House choices plus blanks equal the workbook TBC. The TBC is identical across all four contests.",
+  "geography_note": "All promoted rows map directly or through the verified Baring publisher alias to canonical IDs. No combined group, STATE UOCAVA, split district, or other nongeographic row was attributed to a municipality.",
+  "claim_limits": "FINAL is preserved as the publisher's status label. The workbooks do not support precinct-level or certified-result claims."
+}
